@@ -1,0 +1,9 @@
+# Bilingual SEO launch checklist
+
+1. Replace https://sakura.example/ with the confirmed HTTPS origin, including the trailing slash, in HTML, JSON, sitemap.xml and robots.txt. Publish at the domain root. Use directory URLs for index pages. Keep any staging copy private.
+2. Review English content and obtain Japanese owner sign-off. Confirm the TravelAgency details in data/seo.json and the static JSON-LD in the home, about and contact pages. Do not add an address, rating or other business details without verification.
+3. Replace REPLACE_WITH_SEARCH_CONSOLE_TOKEN in the root index.html and data/seo.json with the HTML verification token. After deployment, verify ownership and submit sitemap.xml. Test representative URLs in both languages, including the structured data, and confirm missing pages return HTTP 404.
+4. Enter the GA4 measurement ID in data/settings.json. Analytics remains disabled via analyticsEnabled in data/seo.json. Before enabling it, complete the privacy and consent review, connect any required consent controls and disable automatic outbound click and form tracking for inquiry links and forms to avoid collecting message URLs or duplicating events. Test whatsapp_click in DebugView. It measures an inquiry click, not delivery or a reservation.
+5. The sitemap covers informational pages and usable planning tools. Excluded paths in data/seo.json apply to both languages. Keep unavailable services, inactive package detail pages, pending contact and legal pages, empty reviews and error pages out. When publishing an approved pair, update both static robots meta tags, the exclusion list and sitemap together. Never index error pages.
+
+Metadata is static. Editing JSON does not rewrite HTML, robots.txt or sitemap.xml. Keep the canonical, en, ja, x-default, Open Graph URL, sharing image, breadcrumb and sitemap URLs consistent. The existing English and Japanese switchers use relative file paths and do not depend on the production origin.

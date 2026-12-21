@@ -1,0 +1,67 @@
+[
+  {
+    "id": "route-10",
+    "tourId": "tours-10-day-tour",
+    "geojson": "assets/maps/routes/10-day-route.geojson",
+    "distanceKm": null,
+    "active": false,
+    "stops": [
+      "colombo",
+      "dambulla",
+      "sigiriya",
+      "polonnaruwa",
+      "kandy",
+      "nuwara-eliya",
+      "ella",
+      "yala",
+      "mirissa",
+      "galle"
+    ],
+    "color": "#974a08"
+  },
+  {
+    "id": "route-3",
+    "tourId": "tours-3-day-tour",
+    "geojson": "assets/maps/routes/3-day-route.geojson",
+    "distanceKm": null,
+    "active": false,
+    "stops": [
+      "galle",
+      "mirissa",
+      "udawalawe"
+    ],
+    "color": "#ad345c"
+  },
+  {
+    "id": "route-5",
+    "tourId": "tours-5-day-tour",
+    "geojson": "assets/maps/routes/5-day-route.geojson",
+    "distanceKm": null,
+    "active": false,
+    "stops": [
+      "kandy",
+      "nuwara-eliya",
+      "ella",
+      "udawalawe",
+      "mirissa"
+    ],
+    "color": "#006557"
+  },
+  {
+    "id": "route-7",
+    "tourId": "tours-7-day-tour",
+    "geojson": "assets/maps/routes/7-day-route.geojson",
+    "distanceKm": null,
+    "active": false,
+    "stops": [
+      "dambulla",
+      "sigiriya",
+      "kandy",
+      "nuwara-eliya",
+      "ella",
+      "yala",
+      "mirissa"
+    ],
+    "color": "#3456a3"
+  }
+]

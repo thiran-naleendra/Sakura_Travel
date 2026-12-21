@@ -1,0 +1,41 @@
+@media (min-width: 64rem) {
+  body > header nav { flex-direction: row; flex-basis: auto; gap: 1.5rem; }
+  body > header .language { order: 1; }
+}
+@media (hover: hover) {
+  .button:enabled:hover, a.button:hover, .language:hover, .menu-toggle:hover {
+    background: var(--gold);
+    color: var(--ocean);
+  }
+  a.card:hover { border-color: var(--gold); }
+}
+
+@media (min-width: 64rem) {
+  header .menu-toggle { display: none; }
+}
+@media (max-width: 63.99rem) {
+  body > header { position: relative; z-index: 5; }
+  body > header nav {
+    position: absolute;
+    inset: 100% 0 auto;
+    max-height: calc(100svh - 5rem);
+    overflow: auto;
+    background: var(--surface);
+    padding: .5rem var(--edge) 1rem;
+    box-shadow: var(--shadow);
+  }
+  header:has(.menu-toggle[aria-expanded="false"]) nav { display: none; }
+  header:has(.menu-toggle[aria-expanded="true"]) nav:not([hidden]) { display: flex; }
+  .menu-toggle { min-width: 4.6em; }
+  input, select, textarea { font-size: 1rem; }
+}
+@media (max-width: 30rem) {
+  body > header { gap: .35rem; font-size: .8rem; }
+  body > header > a:first-child { gap: .28rem; font-size: .95rem; }
+  header .language, header .menu-toggle { padding-inline: .5rem; }
+  body > header .menu-toggle { min-width: 0; }
+}
+@media (scripting: none) {
+  header .menu-toggle { display: none; }
+  body > header:has(.menu-toggle) nav { display: flex; position: static; max-height: none; box-shadow: none; }
+}

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "airport-pickup",
+    "slug": "pickup",
+    "path": "airport-transfers.html",
+    "title": {
+      "en": "Airport pickup",
+      "ja": "空港でのお迎え"
+    },
+    "active": false,
+    "description": {
+      "en": "",
+      "ja": ""
+    },
+    "price": null,
+    "currency": null,
+    "durationMinutes": null
+  },
+  {
+    "id": "airport-drop-off",
+    "slug": "drop-off",
+    "path": "airport-transfers.html",
+    "title": {
+      "en": "Airport drop-off",
+      "ja": "空港へのお見送り"
+    },
+    "active": false,
+    "description": {
+      "en": "",
+      "ja": ""
+    },
+    "price": null,
+    "currency": null,
+    "durationMinutes": null
+  }
+]

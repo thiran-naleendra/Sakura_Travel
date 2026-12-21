@@ -1,0 +1,20 @@
+[
+  {
+    "id": "vehicle-draft",
+    "slug": "vehicle-draft",
+    "path": "airport-transfers.html",
+    "title": {
+      "en": "",
+      "ja": ""
+    },
+    "active": false,
+    "description": {
+      "en": "",
+      "ja": ""
+    },
+    "price": null,
+    "currency": null,
+    "durationMinutes": null,
+    "capacity": null
+  }
+]

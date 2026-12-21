@@ -1,0 +1,25 @@
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  .button, .language, .menu-toggle, nav a, a.card {
+    transition: background-color var(--ease), color var(--ease), border-color var(--ease), transform var(--ease);
+  }
+  [data-reveal].is-visible, .timeline li.is-visible { animation: reveal .36s ease-out; }
+  .intro { animation: arrive .5s ease-out; }
+  #photos button:not([hidden]), dialog figure img { animation: reveal .2s ease-out; }
+  @media (hover: hover) {
+    a.card:hover { transform: translateY(-3px); }
+    .gallery img, .story img { transition: transform .35s ease; }
+    .gallery img:hover, .story:hover img { transform: scale(1.035); }
+  }
+  @media (max-width: 63.99rem) {
+    body > header nav:not([hidden]) { animation: reveal .2s ease-out; }
+  }
+}
+@keyframes reveal {
+  from { opacity: .55; transform: translateY(.5rem); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes arrive {
+  from { transform: translateY(.6rem); }
+  to { transform: none; }
+}

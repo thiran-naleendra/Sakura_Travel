@@ -1,0 +1,20 @@
+[
+  {
+    "id": "bike-draft",
+    "slug": "bike-draft",
+    "path": "bike-rental.html",
+    "title": {
+      "en": "Motorbike and scooter rentals",
+      "ja": "バイク・スクーターレンタル"
+    },
+    "active": false,
+    "description": {
+      "en": "",
+      "ja": ""
+    },
+    "price": null,
+    "currency": null,
+    "durationMinutes": null,
+    "capacity": null
+  }
+]

@@ -1,0 +1,87 @@
+[
+  {
+    "id": "tours",
+    "slug": "tours",
+    "path": "tours.html",
+    "title": {
+      "en": "Tours",
+      "ja": "ツアー一覧"
+    },
+    "active": false,
+    "description": {
+      "en": "",
+      "ja": ""
+    },
+    "price": null,
+    "currency": null,
+    "durationMinutes": null
+  },
+  {
+    "id": "custom-tour",
+    "slug": "custom-tour",
+    "path": "custom-tour.html",
+    "title": {
+      "en": "Custom Tour",
+      "ja": "オーダーメイドツアー"
+    },
+    "active": false,
+    "description": {
+      "en": "",
+      "ja": ""
+    },
+    "price": null,
+    "currency": null,
+    "durationMinutes": null
+  },
+  {
+    "id": "airport-transfers",
+    "slug": "airport-transfers",
+    "path": "airport-transfers.html",
+    "title": {
+      "en": "Airport Transfers",
+      "ja": "空港送迎"
+    },
+    "active": false,
+    "description": {
+      "en": "",
+      "ja": ""
+    },
+    "price": null,
+    "currency": null,
+    "durationMinutes": null
+  },
+  {
+    "id": "bike-rental",
+    "slug": "bike-rental",
+    "path": "bike-rental.html",
+    "title": {
+      "en": "Motorbike and scooter rentals",
+      "ja": "バイク・スクーターレンタル"
+    },
+    "active": false,
+    "description": {
+      "en": "",
+      "ja": ""
+    },
+    "price": null,
+    "currency": null,
+    "durationMinutes": null
+  },
+  {
+    "id": "tour-guide",
+    "slug": "tour-guide",
+    "path": "tour-guide.html",
+    "title": {
+      "en": "Japanese-speaking tour guides",
+      "ja": "日本語ガイド"
+    },
+    "active": false,
+    "description": {
+      "en": "",
+      "ja": ""
+    },
+    "price": null,
+    "currency": null,
+    "durationMinutes": null
+  }
+]

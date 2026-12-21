@@ -1,0 +1,19 @@
+[
+  {
+    "id": "guide-draft",
+    "slug": "guide-draft",
+    "path": "tour-guide.html",
+    "title": {
+      "en": "Japanese-speaking tour guides",
+      "ja": "日本語ガイド"
+    },
+    "active": false,
+    "description": {
+      "en": "",
+      "ja": ""
+    },
+    "price": null,
+    "currency": null,
+    "durationMinutes": null
+  }
+]

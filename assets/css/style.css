@@ -1,0 +1,68 @@
+@font-face {
+  font-family: Poppins;
+  font-style: normal;
+  font-weight: 400;
+  font-display: optional;
+  src: url("../fonts/poppins/latin-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: Poppins;
+  font-style: normal;
+  font-weight: 500;
+  font-display: optional;
+  src: url("../fonts/poppins/latin-500.woff2") format("woff2");
+}
+@font-face {
+  font-family: Poppins;
+  font-style: normal;
+  font-weight: 600;
+  font-display: optional;
+  src: url("../fonts/poppins/latin-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: Poppins;
+  font-style: normal;
+  font-weight: 700;
+  font-display: optional;
+  src: url("../fonts/poppins/latin-700.woff2") format("woff2");
+}
+picture { display: contents; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.7 var(--font);
+  overflow-wrap: anywhere;
+}
+main {
+  flex: 1;
+  padding: clamp(2rem, 7vw, 6rem) var(--edge);
+}
+h1, h2, h3 { line-height: 1.25; text-wrap: balance; font-weight: 600; }
+h1 { font-size: clamp(2rem, 5vw, 4rem); letter-spacing: -.035em; }
+h2 { font-size: clamp(1.5rem, 3vw, 2.5rem); }
+:lang(ja):is(h1, h2, h3) { letter-spacing: .02em; line-height: 1.5; }
+a { color: inherit; text-underline-offset: .25em; }
+button { color: inherit; font: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+main > nav { font-size: .875rem; color: #446560; }
+
+html:lang(ja) {
+  --font: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  line-break: strict;
+}
+html:lang(ja) main :is(h1, h2, h3) {
+  font-family: var(--font);
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: .01em;
+}
+html:lang(ja) main p { line-height: 1.9; }
+body > header > a:first-child { font-family: Poppins, system-ui, sans-serif; }
+header a[lang] { white-space: nowrap; }
+header a[lang="ja"] { font-family: "Noto Sans JP", sans-serif; }
+header a[lang="en"] { font-family: Poppins, sans-serif; }

@@ -1,0 +1,20 @@
+:root {
+  --ocean: #123D3A;
+  --sakura: #E8A1B0;
+  --gold: #D4A853;
+  --paper: #faf9f5;
+  --surface: #fff;
+  --line: #dbe4df;
+  --ink: var(--ocean);
+  --accent: var(--sakura);
+  --font: Poppins, "Noto Sans JP", system-ui, sans-serif;
+  --gap-sm: .5rem;
+  --gap: 1rem;
+  --gap-lg: 2rem;
+  --gutter: clamp(1rem, 5vw, 5rem);
+  --content: 74rem;
+  --edge: max(var(--gutter), (100% - var(--content)) / 2);
+  --radius: 1.25rem;
+  --shadow: 0 12px 36px rgb(18 61 58 / 8%);
+  --ease: 180ms ease;
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "destinations-anuradhapura",
+    "slug": "anuradhapura",
+    "path": "destinations/anuradhapura.html",
+    "title": {
+      "en": "Anuradhapura",
+      "ja": "アヌラーダプラ"
+    },
+    "active": false,
+    "description": {
+      "en": "Explore ancient stupas and shaded paths in the sacred city.",
+      "ja": "聖地の仏塔と木陰の小道を巡ります。"
+    },
+    "latitude": 8.35,
+    "longitude": 80.4
+  },
+  {
+    "id": "destinations-bentota",
+    "slug": "bentota",
+    "path": "destinations/bentota.html",
+    "title": {
+      "en": "Bentota",
+      "ja": "ベントタ"
+    },
+    "active": false,
+    "description": {
+      "en": "Walk beside the river where it meets the ocean.",
+      "ja": "川と海が出会う景色を眺めながら散策します。"
+    },
+    "latitude": 6.42,
+    "longitude": 80
+  },
+  {
+    "id": "destinations-colombo",
+    "slug": "colombo",
+    "path": "destinations/colombo.html",
+    "title": {
+      "en": "Colombo",
+      "ja": "コロンボ"
+    },
+    "active": false,
+    "description": {
+      "en": "Walk the seafront at Galle Face Green and sample a snack from a street stall.",
+      "ja": "ゴールフェイスグリーンの海辺を歩き、屋台の軽食を味わいます。"
+    },
+    "latitude": 6.93,
+    "longitude": 79.85
+  },
+  {
+    "id": "destinations-dambulla",
+    "slug": "dambulla",
+    "path": "destinations/dambulla.html",
+    "title": {
+      "en": "Dambulla",
+      "ja": "ダンブッラ"
+    },
+    "active": false,
+    "description": {
+      "en": "Visit the cave temples and look up at the painted ceilings.",
+      "ja": "石窟寺院を訪れ、天井に広がる壁画を鑑賞します。"
+    },
+    "latitude": 7.86,
+    "longitude": 80.65
+  },
+  {
+    "id": "destinations-ella",
+    "slug": "ella",
+    "path": "destinations/ella.html",
+    "title": {
+      "en": "Ella",
+      "ja": "エッラ"
+    },
+    "active": false,
+    "description": {
+      "en": "Walk to a viewpoint over Nine Arch Bridge and watch the railway curve through the trees.",
+      "ja": "九連アーチ橋を望む展望スポットまで歩き、森を抜ける線路を眺めます。"
+    },
+    "latitude": 6.87,
+    "longitude": 81.05
+  },
+  {
+    "id": "destinations-galle",
+    "slug": "galle",
+    "path": "destinations/galle.html",
+    "title": {
+      "en": "Galle",
+      "ja": "ゴール"
+    },
+    "active": false,
+    "description": {
+      "en": "Trace the fort walls to the lighthouse and browse the old town’s small galleries.",
+      "ja": "城壁沿いに灯台まで歩き、旧市街の小さなギャラリーを巡ります。"
+    },
+    "latitude": 6.027,
+    "longitude": 80.217
+  },
+  {
+    "id": "destinations-hikkaduwa",
+    "slug": "hikkaduwa",
+    "path": "destinations/hikkaduwa.html",
+    "title": {
+      "en": "Hikkaduwa",
+      "ja": "ヒッカドゥワ"
+    },
+    "active": false,
+    "description": {
+      "en": "Take a beach break on the southwest coast.",
+      "ja": "南西海岸のビーチでひと休み。"
+    },
+    "latitude": 6.14,
+    "longitude": 80.1
+  },
+  {
+    "id": "destinations-kandy",
+    "slug": "kandy",
+    "path": "destinations/kandy.html",
+    "title": {
+      "en": "Kandy",
+      "ja": "キャンディ"
+    },
+    "active": false,
+    "description": {
+      "en": "Follow the lakeside path and visit the Temple of the Tooth.",
+      "ja": "湖畔を散策し、仏歯寺を訪れます。"
+    },
+    "latitude": 7.29,
+    "longitude": 80.64
+  },
+  {
+    "id": "destinations-mirissa",
+    "slug": "mirissa",
+    "path": "destinations/mirissa.html",
+    "title": {
+      "en": "Mirissa",
+      "ja": "ミリッサ"
+    },
+    "active": false,
+    "description": {
+      "en": "Walk along the palm-lined shore and stop at Coconut Tree Hill for ocean views.",
+      "ja": "ヤシの並ぶ海岸を散歩し、ココナッツツリーヒルから海を眺めます。"
+    },
+    "latitude": 5.948,
+    "longitude": 80.47
+  },
+  {
+    "id": "destinations-nuwara-eliya",
+    "slug": "nuwara-eliya",
+    "path": "destinations/nuwara-eliya.html",
+    "title": {
+      "en": "Nuwara Eliya",
+      "ja": "ヌワラエリヤ"
+    },
+    "active": false,
+    "description": {
+      "en": "Pause among the tea fields and spend the afternoon beside Gregory Lake.",
+      "ja": "茶畑の風景を眺め、午後はグレゴリー湖のほとりで過ごします。"
+    },
+    "latitude": 6.97,
+    "longitude": 80.78
+  },
+  {
+    "id": "destinations-polonnaruwa",
+    "slug": "polonnaruwa",
+    "path": "destinations/polonnaruwa.html",
+    "title": {
+      "en": "Polonnaruwa",
+      "ja": "ポロンナルワ"
+    },
+    "active": false,
+    "description": {
+      "en": "Compare the ancient palace ruins with the carved stone Buddhas at Gal Vihara.",
+      "ja": "王宮跡とガル・ヴィハーラの石仏を巡り、古代の彫刻を鑑賞します。"
+    },
+    "latitude": 7.94,
+    "longitude": 81
+  },
+  {
+    "id": "destinations-sigiriya",
+    "slug": "sigiriya",
+    "path": "destinations/sigiriya.html",
+    "title": {
+      "en": "Sigiriya",
+      "ja": "シーギリヤ"
+    },
+    "active": false,
+    "description": {
+      "en": "Explore the water gardens before climbing to the ruins on the rock summit.",
+      "ja": "水の庭園を見学し、岩山の頂上に残る遺跡を目指します。"
+    },
+    "latitude": 7.957,
+    "longitude": 80.76
+  },
+  {
+    "id": "destinations-tangalle",
+    "slug": "tangalle",
+    "path": "destinations/tangalle.html",
+    "title": {
+      "en": "Tangalle",
+      "ja": "タンガッラ"
+    },
+    "active": false,
+    "description": {
+      "en": "Explore the sandy bays along the southern coast.",
+      "ja": "南海岸の砂浜と入り江を巡ります。"
+    },
+    "latitude": 6.02,
+    "longitude": 80.8
+  },
+  {
+    "id": "destinations-udawalawe",
+    "slug": "udawalawe",
+    "path": "destinations/udawalawe.html",
+    "title": {
+      "en": "Udawalawe",
+      "ja": "ウダワラウェ"
+    },
+    "active": false,
+    "description": {
+      "en": "Scan the grassland for elephants and watch for kingfishers near the reservoir. Sightings vary.",
+      "ja": "草原でゾウを探し、貯水池の近くでカワセミを観察します。目撃の保証はありません。"
+    },
+    "latitude": 6.44,
+    "longitude": 80.89
+  },
+  {
+    "id": "destinations-yala",
+    "slug": "yala",
+    "path": "destinations/yala.html",
+    "title": {
+      "en": "Yala",
+      "ja": "ヤーラ"
+    },
+    "active": false,
+    "description": {
+      "en": "Look for birds and deer around the waterholes on a proposed jeep drive. Wildlife sightings vary.",
+      "ja": "ジープで水場を巡り、野鳥やシカを探します。動物との出会いは自然次第です。"
+    },
+    "latitude": 6.39,
+    "longitude": 81.52
+  }
+]

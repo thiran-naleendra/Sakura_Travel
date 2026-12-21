@@ -1,0 +1,454 @@
+[
+  {
+    "id": "tours-10-day-tour",
+    "slug": "10-day-tour",
+    "path": "tours/10-day-tour.html",
+    "title": {
+      "en": "10 Day Tour",
+      "ja": "10日間ツアー"
+    },
+    "active": false,
+    "description": {
+      "en": "From Colombo’s seafront to ancient capitals, tea country and the southern beaches.",
+      "ja": "コロンボの海辺から古都、茶畑、南海岸へ。"
+    },
+    "price": null,
+    "currency": null,
+    "durationMinutes": null,
+    "days": 10,
+    "suggestedDays": 10,
+    "previewStops": [
+      [
+        6.93,
+        79.85
+      ],
+      [
+        7.86,
+        80.65
+      ],
+      [
+        7.957,
+        80.76
+      ],
+      [
+        7.94,
+        81
+      ],
+      [
+        7.29,
+        80.64
+      ],
+      [
+        6.97,
+        80.78
+      ],
+      [
+        6.87,
+        81.05
+      ],
+      [
+        6.39,
+        81.52
+      ],
+      [
+        5.948,
+        80.47
+      ],
+      [
+        6.027,
+        80.217
+      ]
+    ],
+    "vehicleIds": [],
+    "included": {
+      "en": [],
+      "ja": []
+    },
+    "excluded": {
+      "en": [],
+      "ja": []
+    }
+  },
+  {
+    "id": "tours-3-day-tour",
+    "slug": "3-day-tour",
+    "path": "tours/3-day-tour.html",
+    "title": {
+      "en": "3 Day Tour",
+      "ja": "3日間ツアー"
+    },
+    "active": false,
+    "description": {
+      "en": "Pair a walk through Galle Fort with a beach day in Mirissa and a safari in Udawalawe.",
+      "ja": "ゴール旧市街とミリッサの海、ウダワラウェのサファリを楽しむ旅。"
+    },
+    "price": null,
+    "currency": null,
+    "durationMinutes": null,
+    "days": 3,
+    "suggestedDays": 3,
+    "previewStops": [
+      [
+        6.027,
+        80.217
+      ],
+      [
+        5.948,
+        80.47
+      ],
+      [
+        6.44,
+        80.89
+      ]
+    ],
+    "vehicleIds": [],
+    "included": {
+      "en": [],
+      "ja": []
+    },
+    "excluded": {
+      "en": [],
+      "ja": []
+    }
+  },
+  {
+    "id": "tours-5-day-tour",
+    "slug": "5-day-tour",
+    "path": "tours/5-day-tour.html",
+    "title": {
+      "en": "5 Day Tour",
+      "ja": "5日間ツアー"
+    },
+    "active": false,
+    "description": {
+      "en": "Travel from Kandy through the hills of Nuwara Eliya and Ella to Mirissa.",
+      "ja": "キャンディからヌワラエリヤとエッラの高原を抜け、ミリッサへ。"
+    },
+    "price": null,
+    "currency": null,
+    "durationMinutes": null,
+    "days": 5,
+    "suggestedDays": 5,
+    "previewStops": [
+      [
+        7.29,
+        80.64
+      ],
+      [
+        6.97,
+        80.78
+      ],
+      [
+        6.87,
+        81.05
+      ],
+      [
+        6.44,
+        80.89
+      ],
+      [
+        5.948,
+        80.47
+      ]
+    ],
+    "vehicleIds": [],
+    "included": {
+      "en": [],
+      "ja": []
+    },
+    "excluded": {
+      "en": [],
+      "ja": []
+    }
+  },
+  {
+    "id": "tours-7-day-tour",
+    "slug": "7-day-tour",
+    "path": "tours/7-day-tour.html",
+    "title": {
+      "en": "7 Day Tour",
+      "ja": "7日間ツアー"
+    },
+    "active": false,
+    "description": {
+      "en": "Combine Sigiriya’s rock fortress, the hill railway and the wildlife of Yala.",
+      "ja": "シーギリヤの岩山、高原鉄道、ヤーラの野生動物を巡ります。"
+    },
+    "price": null,
+    "currency": null,
+    "durationMinutes": null,
+    "days": 7,
+    "suggestedDays": 7,
+    "previewStops": [
+      [
+        7.86,
+        80.65
+      ],
+      [
+        7.957,
+        80.76
+      ],
+      [
+        7.29,
+        80.64
+      ],
+      [
+        6.97,
+        80.78
+      ],
+      [
+        6.87,
+        81.05
+      ],
+      [
+        6.39,
+        81.52
+      ],
+      [
+        5.948,
+        80.47
+      ]
+    ],
+    "vehicleIds": [],
+    "included": {
+      "en": [],
+      "ja": []
+    },
+    "excluded": {
+      "en": [],
+      "ja": []
+    }
+  },
+  {
+    "id": "tours-cultural-triangle-tour",
+    "slug": "cultural-triangle-tour",
+    "path": "tours/cultural-triangle-tour.html",
+    "title": {
+      "en": "Cultural Triangle Tour",
+      "ja": "文化三角地帯ツアー"
+    },
+    "active": false,
+    "description": {
+      "en": "Explore cave paintings, royal gardens and ancient stone carvings across three historic sites.",
+      "ja": "三つの史跡で石窟壁画、王家の庭園、古代の石彫を鑑賞します。"
+    },
+    "price": null,
+    "currency": null,
+    "durationMinutes": null,
+    "days": null,
+    "suggestedDays": 3,
+    "previewStops": [
+      [
+        7.86,
+        80.65
+      ],
+      [
+        7.957,
+        80.76
+      ],
+      [
+        7.94,
+        81
+      ]
+    ],
+    "vehicleIds": [],
+    "included": {
+      "en": [],
+      "ja": []
+    },
+    "excluded": {
+      "en": [],
+      "ja": []
+    }
+  },
+  {
+    "id": "tours-ella-day-tour",
+    "slug": "ella-day-tour",
+    "path": "tours/ella-day-tour.html",
+    "title": {
+      "en": "Ella Day Tour",
+      "ja": "エッラ日帰りツアー"
+    },
+    "active": false,
+    "description": {
+      "en": "Spend a day on the trails above Ella and beside its landmark railway bridge.",
+      "ja": "エッラの山道と有名な鉄道橋を歩く一日。"
+    },
+    "price": null,
+    "currency": null,
+    "durationMinutes": null,
+    "days": 1,
+    "suggestedDays": 1,
+    "previewStops": [
+      [
+        6.865,
+        81.063
+      ],
+      [
+        6.87,
+        81.05
+      ]
+    ],
+    "vehicleIds": [],
+    "included": {
+      "en": [],
+      "ja": []
+    },
+    "excluded": {
+      "en": [],
+      "ja": []
+    }
+  },
+  {
+    "id": "tours-galle-day-tour",
+    "slug": "galle-day-tour",
+    "path": "tours/galle-day-tour.html",
+    "title": {
+      "en": "Galle Day Tour",
+      "ja": "ゴール日帰りツアー"
+    },
+    "active": false,
+    "description": {
+      "en": "Discover the fort on foot, from the clock tower to the lighthouse.",
+      "ja": "時計塔から灯台まで、城壁の街を徒歩で巡ります。"
+    },
+    "price": null,
+    "currency": null,
+    "durationMinutes": null,
+    "days": 1,
+    "suggestedDays": 1,
+    "previewStops": [
+      [
+        6.029,
+        80.215
+      ],
+      [
+        6.027,
+        80.217
+      ]
+    ],
+    "vehicleIds": [],
+    "included": {
+      "en": [],
+      "ja": []
+    },
+    "excluded": {
+      "en": [],
+      "ja": []
+    }
+  },
+  {
+    "id": "tours-mirissa-day-tour",
+    "slug": "mirissa-day-tour",
+    "path": "tours/mirissa-day-tour.html",
+    "title": {
+      "en": "Mirissa Day Tour",
+      "ja": "ミリッサ日帰りツアー"
+    },
+    "active": false,
+    "description": {
+      "en": "Slow down with a beach walk and a visit to Coconut Tree Hill.",
+      "ja": "ビーチを散策し、ココナッツツリーヒルでのんびり過ごします。"
+    },
+    "price": null,
+    "currency": null,
+    "durationMinutes": null,
+    "days": 1,
+    "suggestedDays": 1,
+    "previewStops": [
+      [
+        5.944,
+        80.459
+      ],
+      [
+        5.948,
+        80.47
+      ]
+    ],
+    "vehicleIds": [],
+    "included": {
+      "en": [],
+      "ja": []
+    },
+    "excluded": {
+      "en": [],
+      "ja": []
+    }
+  },
+  {
+    "id": "tours-udawalawe-safari",
+    "slug": "udawalawe-safari",
+    "path": "tours/udawalawe-safari.html",
+    "title": {
+      "en": "Udawalawe Safari",
+      "ja": "ウダワラウェサファリ"
+    },
+    "active": false,
+    "description": {
+      "en": "Explore open grassland and reservoir habitats in search of elephants and birds.",
+      "ja": "草原と貯水池の周辺でゾウや野鳥を探します。"
+    },
+    "price": null,
+    "currency": null,
+    "durationMinutes": null,
+    "days": null,
+    "suggestedDays": 1,
+    "previewStops": [
+      [
+        6.435,
+        80.84
+      ],
+      [
+        6.44,
+        80.89
+      ]
+    ],
+    "vehicleIds": [],
+    "included": {
+      "en": [],
+      "ja": []
+    },
+    "excluded": {
+      "en": [],
+      "ja": []
+    }
+  },
+  {
+    "id": "tours-yala-safari",
+    "slug": "yala-safari",
+    "path": "tours/yala-safari.html",
+    "title": {
+      "en": "Yala Safari",
+      "ja": "ヤーラサファリ"
+    },
+    "active": false,
+    "description": {
+      "en": "Pair the lakes of Tissamaharama with a wildlife drive in Yala.",
+      "ja": "ティッサマハーラーマの湖とヤーラのサファリを楽しみます。"
+    },
+    "price": null,
+    "currency": null,
+    "durationMinutes": null,
+    "days": null,
+    "suggestedDays": 1,
+    "previewStops": [
+      [
+        6.28,
+        81.29
+      ],
+      [
+        6.39,
+        81.52
+      ]
+    ],
+    "vehicleIds": [],
+    "included": {
+      "en": [],
+      "ja": []
+    },
+    "excluded": {
+      "en": [],
+      "ja": []
+    }
+  }
+]

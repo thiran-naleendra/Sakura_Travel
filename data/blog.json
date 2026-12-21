@@ -1,0 +1,100 @@
+[
+  {
+    "id": "blog-articles-airport-to-mirissa-travel-guide",
+    "slug": "airport-to-mirissa-travel-guide",
+    "path": "blog/articles/airport-to-mirissa-travel-guide.html",
+    "title": {
+      "en": "Airport To Mirissa Travel Guide",
+      "ja": "空港からミリッサへの行き方"
+    },
+    "active": false,
+    "description": {
+      "en": "",
+      "ja": ""
+    }
+  },
+  {
+    "id": "blog-articles-best-things-to-do-in-mirissa",
+    "slug": "best-things-to-do-in-mirissa",
+    "path": "blog/articles/best-things-to-do-in-mirissa.html",
+    "title": {
+      "en": "Best Things To Do In Mirissa",
+      "ja": "ミリッサの楽しみ方"
+    },
+    "active": false,
+    "description": {
+      "en": "",
+      "ja": ""
+    }
+  },
+  {
+    "id": "blog-articles-best-time-to-visit-sri-lanka",
+    "slug": "best-time-to-visit-sri-lanka",
+    "path": "blog/articles/best-time-to-visit-sri-lanka.html",
+    "title": {
+      "en": "Best Time To Visit Sri Lanka",
+      "ja": "スリランカ旅行のベストシーズン"
+    },
+    "active": false,
+    "description": {
+      "en": "",
+      "ja": ""
+    }
+  },
+  {
+    "id": "blog-articles-mirissa-bike-rental-guide",
+    "slug": "mirissa-bike-rental-guide",
+    "path": "blog/articles/mirissa-bike-rental-guide.html",
+    "title": {
+      "en": "Mirissa Bike Rental Guide",
+      "ja": "ミリッサのバイクレンタルガイド"
+    },
+    "active": false,
+    "description": {
+      "en": "",
+      "ja": ""
+    }
+  },
+  {
+    "id": "blog-articles-southern-sri-lanka-travel-guide",
+    "slug": "southern-sri-lanka-travel-guide",
+    "path": "blog/articles/southern-sri-lanka-travel-guide.html",
+    "title": {
+      "en": "Southern Sri Lanka Travel Guide",
+      "ja": "スリランカ南部の旅"
+    },
+    "active": false,
+    "description": {
+      "en": "",
+      "ja": ""
+    }
+  },
+  {
+    "id": "blog-articles-sri-lanka-7-day-itinerary",
+    "slug": "sri-lanka-7-day-itinerary",
+    "path": "blog/articles/sri-lanka-7-day-itinerary.html",
+    "title": {
+      "en": "Sri Lanka 7 Day Itinerary",
+      "ja": "スリランカ7日間モデルコース"
+    },
+    "active": false,
+    "description": {
+      "en": "",
+      "ja": ""
+    }
+  },
+  {
+    "id": "blog-articles-sri-lanka-japanese-travel-guide",
+    "slug": "sri-lanka-japanese-travel-guide",
+    "path": "blog/articles/sri-lanka-japanese-travel-guide.html",
+    "title": {
+      "en": "Sri Lanka Japanese Travel Guide",
+      "ja": "日本人向けスリランカ旅行ガイド"
+    },
+    "active": false,
+    "description": {
+      "en": "",
+      "ja": ""
+    }
+  }
+]

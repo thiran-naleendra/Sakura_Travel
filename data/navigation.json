@@ -1,0 +1,38 @@
+[
+  {
+    "id": "tours",
+    "slug": "tours",
+    "path": "tours.html",
+    "title": {
+      "en": "Tours",
+      "ja": "ツアー一覧"
+    }
+  },
+  {
+    "id": "destinations-index",
+    "slug": "index",
+    "path": "destinations/index.html",
+    "title": {
+      "en": "Destinations",
+      "ja": "観光地一覧"
+    }
+  },
+  {
+    "id": "blog-index",
+    "slug": "index",
+    "path": "blog/index.html",
+    "title": {
+      "en": "Travel blog",
+      "ja": "旅のブログ"
+    }
+  },
+  {
+    "id": "contact",
+    "slug": "contact",
+    "path": "contact.html",
+    "title": {
+      "en": "Contact",
+      "ja": "お問い合わせ"
+    }
+  }
+]

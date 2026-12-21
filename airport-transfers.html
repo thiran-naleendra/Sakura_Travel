@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mirissa Airport Transfers | Pickup &amp; Drop-off | Sakura Travel</title>
+  <meta name="description" content="Plan an airport transfer to or from Mirissa. Share the pickup point, destination, date, passengers and luggage to ask about a vehicle and fare.">
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://sakura.example/airport-transfers.html">
+  <link rel="alternate" hreflang="en" href="https://sakura.example/airport-transfers.html">
+  <link rel="alternate" hreflang="ja" href="https://sakura.example/ja/airport-transfers.html">
+  <link rel="alternate" hreflang="x-default" href="https://sakura.example/airport-transfers.html">
+  <meta property="og:site_name" content="Sakura Travel">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:title" content="Mirissa Airport Transfers | Pickup &amp; Drop-off | Sakura Travel">
+  <meta property="og:description" content="Plan an airport transfer to or from Mirissa. Share the pickup point, destination, date, passengers and luggage to ask about a vehicle and fare.">
+  <meta property="og:url" content="https://sakura.example/airport-transfers.html">
+  <meta property="og:image" content="https://sakura.example/assets/images/hero/home-3.webp">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:image:alt" content="Mirissa coastline">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mirissa Airport Transfers | Pickup &amp; Drop-off | Sakura Travel">
+  <meta name="twitter:description" content="Plan an airport transfer to or from Mirissa. Share the pickup point, destination, date, passengers and luggage to ask about a vehicle and fare.">
+  <meta name="twitter:image" content="https://sakura.example/assets/images/hero/home-3.webp">
+  <meta name="twitter:image:alt" content="Mirissa coastline">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://sakura.example/"},{"@type":"ListItem","position":2,"name":"Airport Transfers","item":"https://sakura.example/airport-transfers.html"}]}</script>
+  <link rel="icon" href="favicon.svg">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preload" as="font" href="assets/fonts/poppins/latin-700.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/tours.css">
+  <link rel="stylesheet" href="assets/css/map.css">
+  <script type="module" fetchpriority="low" src="assets/js/transfers.js"></script>
+  <script type="module" fetchpriority="low" src="assets/js/main.js"></script>
+</head>
+<body data-service="airport-transfers">
+  <header>
+    <a href="index.html">Sakura Travel</a>
+    <nav id="primary-menu" aria-label="Main">
+      <a href="tours.html">Tours</a>
+      <a href="destinations/index.html">Destinations</a>
+      <a href="blog/index.html">Travel blog</a>
+      <a href="contact.html">Contact</a>
+      
+    </nav>
+    <a class="language" lang="ja" hreflang="ja" aria-label="日本語に切り替える" href="ja/airport-transfers.html">日本語</a>
+    <button type="button" class="menu-toggle" aria-controls="primary-menu" aria-expanded="false">Menu</button>
+  </header>
+  <main>
+    <nav aria-label="Breadcrumb"><a href="index.html">Home</a> / <span aria-current="page">Airport Transfers</span></nav>
+    <div class="cover">
+      <picture><source type="image/avif" srcset="assets/images/hero/home-3-480.avif 480w, assets/images/hero/home-3-800.avif 800w, assets/images/hero/home-3-1280.avif 1280w, assets/images/hero/home-3-1920.avif 1920w" sizes="(max-width: 45rem) 100vw, (max-width: 82rem) 90vw, 1184px"><img fetchpriority="high" width="1920" height="1080" src="assets/images/hero/home-3.webp" alt="Mirissa coastline"></picture>
+      <div><small>Mirissa · Sri Lanka</small><h1>Mirissa airport transfers</h1><p>Arrange airport pickup or drop-off in Sri Lanka. Share your route, group size and luggage to request a suitable vehicle and fare.</p></div>
+    </div>
+    <div class="layout explore">
+      <div data-reveal>
+        <h2>Your airport journey</h2><h3>Airport pickup</h3><p>Enter your arrival airport and hotel address. Include your flight number and arrival time in the notes.</p><h3>Airport drop-off</h3><p>Tell us where to collect you and when your flight departs. Mention oversized bags so we can discuss space.</p>
+        <h2>Vehicles &amp; passengers</h2>
+        <div id="catalog" class="card-grid"><p>Ask us to confirm a vehicle and passenger capacity for your group.</p></div>
+      </div>
+      <form class="card" style="display:block" id="service-form">
+        <h2>Plan your inquiry</h2>
+        <label><span>Transfer</span><select name="direction" required><option value="pickup">Airport pickup</option><option value="drop-off">Airport drop-off</option></select></label>
+        <label><span>Pickup location</span><input name="origin" type="text" required maxlength="120" pattern=".*\S.*"></label>
+        <label><span>Destination</span><input name="destination" type="text" required maxlength="120" pattern=".*\S.*"></label>
+        <label><span>Travel date</span><input name="date" type="date" required ></label>
+        <label><span>Passengers</span><input name="passengers" type="number" required min="1" step="1" value="1"></label>
+        <label><span>Bags</span><input name="bags" type="number" required min="0" step="1" value="0"></label>
+        <label><span>Vehicle preference</span><select name="vehicle" required><option value="any">Please advise</option></select></label>
+        <label><span>Notes (optional)</span><textarea name="notes" rows="3" maxlength="500"></textarea></label>
+        <p id="estimate" aria-live="polite"></p>
+        <button type="submit" disabled class="button button--whatsapp">Ask on WhatsApp</button>
+        <p role="status" id="status">WhatsApp inquiries are currently unavailable.</p>
+      </form>
+    </div>
+  </main>
+  <footer>Sakura Travel · Mirissa, Sri Lanka<nav data-site-links aria-label="Footer"><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="privacy-policy.html">Privacy</a><a href="terms-and-conditions.html">Terms</a></nav></footer>
+</body>
+</html>
