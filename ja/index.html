@@ -111,6 +111,8 @@
       <a data-place="yala" href="destinations/yala.html"><picture><source type="image/avif" srcset="../assets/images/destinations/yala-480.avif 480w, ../assets/images/destinations/yala-800.avif 800w" sizes="(max-width: 48rem) 45vw, 22vw"><img loading="lazy" width="480" height="320" src="../assets/images/destinations/yala.webp" alt="砂道を歩くヒョウ"></picture><strong>ヤーラ</strong></a>
       <a data-place="udawalawe" href="destinations/udawalawe.html"><picture><source type="image/avif" srcset="../assets/images/destinations/udawalawe-480.avif 480w, ../assets/images/destinations/udawalawe-800.avif 800w" sizes="(max-width: 48rem) 45vw, 22vw"><img loading="lazy" width="480" height="320" src="../assets/images/destinations/udawalawe.webp" alt="木々の中のゾウの親子"></picture><strong>ウダワラウェ</strong></a></div>
       <div class="atlas">
+        <label class="route-choice" hidden>ルート <select id="island-route" aria-controls="map"><option value="">すべての観光地</option></select></label>
+        <div class="island-view">
         <div id="map" role="region" aria-label="スリランカの地図"></div>
         <div id="map-list"><h3>観光地ガイド</h3><a data-guide="mirissa" href="destinations/mirissa.html"><strong>ミリッサ</strong></a>
       <a data-guide="ella" href="destinations/ella.html"><strong>エッラ</strong></a>
@@ -120,6 +122,8 @@
       <a data-guide="nuwara-eliya" href="destinations/nuwara-eliya.html"><strong>ヌワラエリヤ</strong></a>
       <a data-guide="yala" href="destinations/yala.html"><strong>ヤーラ</strong></a>
       <a data-guide="udawalawe" href="destinations/udawalawe.html"><strong>ウダワラウェ</strong></a></div>
+        </div>
+        <small id="route-note" role="status"></small>
       </div>
     </div>
     <a class="button" href="explore-sri-lanka.html">地図でスリランカを探索 →</a>

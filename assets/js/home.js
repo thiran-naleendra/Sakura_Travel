@@ -83,36 +83,9 @@ document.querySelectorAll(".slider button").forEach((button, index) => {
 });
 
 const panel = document.querySelector("#map");
-const fallback = document.querySelector("#map-list");
 async function showMap() {
-  const { createMap } = await import("./leaflet.js");
-  const places = await loadData("destinations");
-  const { L, map } = await createMap(panel, true);
-  // Keep the guides in place until the visible tiles have actually loaded.
-  map.eachLayer(layer => {
-    if (!(layer instanceof L.TileLayer)) return;
-    layer.on("load", () => {
-      const tiles = [...layer.getContainer().querySelectorAll("img")];
-      const ready = tiles.length > 0 && tiles.every(tile => tile.naturalWidth > 0);
-      panel.classList.toggle("ready", ready);
-      fallback.hidden = ready;
-    });
-  });
-  for (const card of document.querySelectorAll("[data-place]")) {
-    const place = places.find(item => item.slug === card.dataset.place);
-    if (!place || ![place.latitude, place.longitude].every(Number.isFinite)) continue;
-    const link = document.createElement("a");
-    link.href = card.href;
-    link.textContent = place.title[language];
-    const marker = L.marker([place.latitude, place.longitude], { alt: link.textContent }).addTo(map).bindPopup(link);
-    card.addEventListener("mouseenter", () => marker.openPopup());
-  }
-  const fit = () => {
-    map.invalidateSize({ pan: false });
-    map.fitBounds([[5.85,79.55],[9.85,81.95]], { padding: [14,14], animate: false });
-  };
-  fit();
-  if ("ResizeObserver" in window) new ResizeObserver(fit).observe(panel);
+  const { showIsland } = await import("./island.js");
+  await showIsland(panel);
 }
 
 if ("IntersectionObserver" in window) {

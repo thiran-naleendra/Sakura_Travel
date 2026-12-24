@@ -1,7 +1,7 @@
 import { localizeMap } from "./language.js";
 
 // Called by each map's visibility observer, never during normal page startup.
-export async function createMap(panel, preview = false) {
+export async function createMap(panel, preview = false, island = false) {
   const base = new URL("../vendor/leaflet/", import.meta.url);
   const style = document.createElement("link");
   style.rel = "stylesheet";
@@ -19,13 +19,14 @@ export async function createMap(panel, preview = false) {
   panel.replaceChildren();
   const map = L.map(panel, {
     scrollWheelZoom: false,
+    ...(island && { zoomSnap: 0.1, zoomDelta: 0.5, maxZoom: 12 }),
     dragging: !preview || !L.Browser.mobile,
     zoomAnimation: motion,
     fadeAnimation: motion,
     markerZoomAnimation: motion
   });
   localizeMap(map);
-  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+  if (!island) L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 19,
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
   }).addTo(map);
