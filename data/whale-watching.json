@@ -1,0 +1,56 @@
+[
+  {
+    "id": "mirissa-whales",
+    "active": true,
+    "title": {
+      "en": "Mirissa whale watching",
+      "ja": "ミリッサのホエールウォッチング"
+    },
+    "description": {
+      "en": "Head out from Mirissa to look for whales in the Indian Ocean. Sightings depend on wildlife and sea conditions and cannot be guaranteed.",
+      "ja": "ミリッサからインド洋へ出航し、クジラを探します。自然の海での観察のため、必ず出会えるとは限りません。"
+    },
+    "image": "assets/images/services/mirissa-whale.webp",
+    "alt": {
+      "en": "Whale surfacing off Mirissa",
+      "ja": "ミリッサ沖で海面に姿を見せるクジラ"
+    },
+    "credit": {
+      "author": "DammikaD",
+      "url": "https://commons.wikimedia.org/wiki/File:Whale_watching_in_Mirissa.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "hero": {
+      "image": "assets/images/services/7.webp",
+      "alt": {
+        "en": "Boats moored in a Sri Lankan harbour",
+        "ja": "スリランカの港に並ぶ船"
+      },
+      "credit": {
+        "author": "Ishan Kahapola Arachchi",
+        "url": "https://unsplash.com/photos/a-bunch-of-boats-that-are-sitting-in-the-water-h1lENP0aJVc"
+      }
+    },
+    "departure": {
+      "en": "Mirissa, Sri Lanka · Confirm the exact meeting point before departure.",
+      "ja": "スリランカ・ミリッサ（集合場所は事前にご確認ください）"
+    },
+    "highlights": {
+      "en": [
+        "Watch for whale spouts and tail flukes.",
+        "See the southern coastline from the water."
+      ],
+      "ja": [
+        "潮吹きや尾びれを目印にクジラを探します。",
+        "船上から南海岸の景色を楽しみます。"
+      ]
+    },
+    "durationMinutes": null,
+    "itinerary": null,
+    "departureTime": null,
+    "included": null,
+    "excluded": null,
+    "price": null,
+    "currency": "LKR"
+  }
+]

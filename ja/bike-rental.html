@@ -4,9 +4,9 @@
   <!-- 翻訳確認待ち：公開前に日本語担当の事業主が内容をご確認ください。 -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ミリッサのバイクレンタル｜スクーター・オートバイ | Sakura Travel</title>
-  <meta name="description" content="ミリッサ観光に便利なスクーターやオートバイのレンタル。貸出日と返却日を選び、車種や仕様、日額・週額料金、貸出条件を確認しましょう。">
-  <meta name="robots" content="noindex,follow">
+  <title>ミリッサのバイク・トゥクトゥクレンタル | Sakura Travel</title>
+  <meta name="description" content="ミリッサでスクーター、オートバイ、トゥクトゥクをレンタル。車種を比較し、ご希望の日程の料金と空き状況をWhatsAppでお問い合わせください。">
+  <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://sakura.example/ja/bike-rental.html">
   <link rel="alternate" hreflang="en" href="https://sakura.example/bike-rental.html">
   <link rel="alternate" hreflang="ja" href="https://sakura.example/ja/bike-rental.html">
@@ -15,20 +15,20 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:locale:alternate" content="en_US">
-  <meta property="og:title" content="ミリッサのバイクレンタル｜スクーター・オートバイ | Sakura Travel">
-  <meta property="og:description" content="ミリッサ観光に便利なスクーターやオートバイのレンタル。貸出日と返却日を選び、車種や仕様、日額・週額料金、貸出条件を確認しましょう。">
+  <meta property="og:title" content="ミリッサのバイク・トゥクトゥクレンタル | Sakura Travel">
+  <meta property="og:description" content="ミリッサでスクーター、オートバイ、トゥクトゥクをレンタル。車種を比較し、ご希望の日程の料金と空き状況をWhatsAppでお問い合わせください。">
   <meta property="og:url" content="https://sakura.example/ja/bike-rental.html">
   <meta property="og:image" content="https://sakura.example/assets/images/hero/home-0.webp">
   <meta property="og:image:width" content="1920">
   <meta property="og:image:height" content="1440">
   <meta property="og:image:alt" content="ミリッサのココナッツツリーヒル">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="ミリッサのバイクレンタル｜スクーター・オートバイ | Sakura Travel">
-  <meta name="twitter:description" content="ミリッサ観光に便利なスクーターやオートバイのレンタル。貸出日と返却日を選び、車種や仕様、日額・週額料金、貸出条件を確認しましょう。">
+  <meta name="twitter:title" content="ミリッサのバイク・トゥクトゥクレンタル | Sakura Travel">
+  <meta name="twitter:description" content="ミリッサでスクーター、オートバイ、トゥクトゥクをレンタル。車種を比較し、ご希望の日程の料金と空き状況をWhatsAppでお問い合わせください。">
   <meta name="twitter:image" content="https://sakura.example/assets/images/hero/home-0.webp">
   <meta name="twitter:image:alt" content="ミリッサのココナッツツリーヒル">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://sakura.example/ja/"},{"@type":"ListItem","position":2,"name":"バイク・スクーターレンタル","item":"https://sakura.example/ja/bike-rental.html"}]}</script>
-  <link rel="icon" href="../favicon.svg">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://sakura.example/ja/"},{"@type":"ListItem","position":2,"name":"バイク・トゥクトゥクレンタル","item":"https://sakura.example/ja/bike-rental.html"}]}</script>
+  <link rel="icon" href="../favicon.ico">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
   <link rel="manifest" href="../site.webmanifest">
   <link rel="preload" as="font" href="../assets/fonts/poppins/latin-700.woff2" type="font/woff2" crossorigin>
@@ -38,35 +38,59 @@
   <link rel="stylesheet" href="../assets/css/map.css">
   <script type="module" fetchpriority="low" src="../assets/js/bikes.js"></script>
   <script type="module" fetchpriority="low" src="../assets/js/main.js"></script>
+  <link rel="stylesheet" href="../assets/css/offers.css">
+  <script type="module" src="../assets/js/service-cards.js"></script>
+  <link rel="stylesheet" href="../assets/css/navigation.css">
 </head>
 <body data-service="bike-rental">
   <header>
-    <a href="../ja/index.html">Sakura Travel</a>
-    <nav id="primary-menu" aria-label="メニュー">
-      <a href="../ja/tours.html">ツアー一覧</a>
-      <a href="../ja/destinations/index.html">観光地一覧</a>
-      <a href="../ja/blog/index.html">旅のブログ</a>
-      <a href="../ja/contact.html">お問い合わせ</a>
-      
-    </nav>
-    <a class="language" lang="en" hreflang="en" aria-label="Switch to English" href="../bike-rental.html">English</a>
+  <a href="../ja/index.html"><img class="brand-mark" src="../apple-touch-icon.png" alt="" width="48" height="48">Sakura Travel</a>
+  <nav id="primary-menu" aria-label="メニュー">
+    <a href="../ja/index.html">ホーム</a>
+    <a href="../ja/tours.html">ツアー</a>
+    <a href="../ja/index.html#services">サービス</a>
+    <a href="../ja/destinations/index.html">観光地</a>
+    <a href="../ja/about.html">私たちについて</a>
+    <a href="../ja/contact.html">お問い合わせ</a>
+    
+  </nav>
+    <a class="button quick" href="../ja/contact.html"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17a10 10 0 1 1 4 4l-6 1z M8 7q-2 3 3 7t6 1l-3-2-1 1-4-4 1-1z"/></svg><span>WhatsApp</span></a>
+    <a class="language" lang="en" hreflang="en" aria-label="Switch to English" href="../bike-rental.html"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h20M12 2q-8 10 0 20 8-10 0-20"/></svg>English</a>
     <button type="button" class="menu-toggle" aria-controls="primary-menu" aria-expanded="false">メニュー</button>
   </header>
   <main>
-    <nav aria-label="パンくず"><a href="../ja/index.html">ホーム</a> / <span aria-current="page">バイク・スクーターレンタル</span></nav>
+    <nav aria-label="パンくず"><a href="../ja/index.html">ホーム</a> / <span aria-current="page">バイク・トゥクトゥクレンタル</span></nav>
     <div class="cover">
       <picture><source type="image/avif" srcset="../assets/images/hero/home-0-480.avif 480w, ../assets/images/hero/home-0-800.avif 800w, ../assets/images/hero/home-0-1280.avif 1280w, ../assets/images/hero/home-0-1920.avif 1920w" sizes="(max-width: 45rem) 100vw, (max-width: 82rem) 90vw, 1184px"><img fetchpriority="high" width="1920" height="1440" src="../assets/images/hero/home-0.webp" alt="ミリッサのココナッツツリーヒル"></picture>
-      <div><small>Mirissa · Sri Lanka</small><h1>ミリッサのバイクレンタル</h1><p>スクーターやバイクでミリッサと南海岸へ。ご希望の車種と期間を選び、レンタル料金をご相談ください。</p></div>
+      <div><small>Mirissa · Sri Lanka</small><h1>ミリッサのバイク・トゥクトゥクレンタル</h1><p>ミリッサでスクーター、オートバイ、トゥクトゥクをレンタル。車種を比較し、ご希望の日程の料金と空き状況をWhatsAppでお問い合わせください。</p></div>
     </div>
+    <section aria-labelledby="offer-heading">
+      <h2 id="offer-heading">スクーターとオートバイ</h2>
+      <p>写真は参考車両です。実際の仕様や週額料金についてはお問い合わせください。</p>
+      <div class="offers" data-offers="bikes">
+        <article class="card"><h3>Yamaha Ray ZR</h3><p>ミリッサのビーチやカフェ巡りに向いたスポーティーなスクーターです。</p></article>
+        <article class="card"><h3>Honda Dio</h3><p>街中の移動や市場へのお出かけに便利なコンパクトスクーターです。</p></article>
+        <article class="card"><h3>TVS NTORQ</h3><p>シャープなデザインと幅広のシートが特徴の、海沿いの散策にぴったりのスクーターです。</p></article>
+        <article class="card"><h3>Yamaha FZ</h3><p>マニュアル操作を好むライダー向けのストリートバイクです。</p></article>
+      </div>
+
+    </section>
+    <section id="tuk-tuk" aria-labelledby="tuk-heading">
+      <h2 id="tuk-heading">トゥクトゥクレンタル</h2>
+      <p>運転に必要な書類、保証金、保険、返却場所はご利用前にお問い合わせください。</p>
+      <div class="offers" data-offers="tuk-tuks" data-service="tuk-tuk-rental">
+        <article class="card"><h3>ミリッサのトゥクトゥク</h3><p>屋根付きの後部座席を備えた三輪車で南海岸を巡りませんか。ご希望の期間と受取場所をお知らせください。</p></article>
+      </div>
+
+    </section>
     <div class="layout explore">
       <div data-reveal>
         <h2>レンタル条件</h2><p>免許、ヘルメット、保険、保証金について事前にご確認ください。走行距離、燃料、返却条件は車種ごとにご相談ください。</p>
-        <h2>レンタルの種類</h2>
-        <div id="catalog" class="card-grid"><p>スクーターとバイクの仕様・料金はお問い合わせください。</p></div>
+        <div id="catalog" hidden></div>
       </div>
       <form class="card" style="display:block" id="service-form">
         <h2>お問い合わせ内容</h2>
-        <label><span>種類</span><select name="kind" required><option value="scooter">スクーター</option><option value="motorcycle">オートバイ</option></select></label>
+        <label><span>種類</span><select name="kind" required><option value="scooter">スクーター</option><option value="motorcycle">オートバイ</option><option value="tuk-tuk">トゥクトゥク</option></select></label>
         <label><span>車種</span><select name="model" required><option value="any">相談したい</option></select></label>
         <label><span>貸出日</span><input name="start" type="date" required ></label>
         <label><span>返却日</span><input name="end" type="date" required ></label>
@@ -76,6 +100,7 @@
         <p role="status" id="status">現在WhatsAppでのお問い合わせはご利用いただけません。</p>
       </form>
     </div>
+    <nav class="offer-footer" aria-label="関連サービス"><a href="whale-watching.html">ホエールウォッチング</a><a href="safari-packages.html">サファリツアー</a><a href="airport-transfers.html">空港送迎</a></nav>
   </main>
   <footer>Sakura Travel · スリランカ、ミリッサ<nav data-site-links aria-label="フッター"><a href="about.html">私たちについて</a><a href="faq.html">よくある質問</a><a href="privacy-policy.html">プライバシー</a><a href="terms-and-conditions.html">利用規約</a></nav></footer>
 </body>

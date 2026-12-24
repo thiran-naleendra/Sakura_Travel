@@ -1,7 +1,7 @@
 import { loadData } from "./data-loader.js";
 
 // Supply a package or service title as detail when available.
-export async function inquiryLink(serviceId, detail = "", lang = "en") {
+export async function inquiryLink(serviceId, detail = "", lang = "en", customMessage = "") {
   const [settings, services] = await Promise.all([loadData("settings"), loadData("services")]);
   const service = services.find(item => item.id === serviceId);
   const phone = settings.whatsapp;
@@ -11,7 +11,7 @@ export async function inquiryLink(serviceId, detail = "", lang = "en") {
     ? [`こんにちは。サクラトラベルの「${title}」についてお伺いします。`, detail,
        "料金と空き状況を教えていただけますか。よろしくお願いいたします。"].filter(Boolean).join("\n\n")
     : "Please send details about " + [title, detail].filter(Boolean).join(" — ") + ".";
-  return `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+  return `https://wa.me/${phone}?text=${encodeURIComponent(customMessage || message)}`;
 }
 
 export async function inquiryButton(serviceId, detail = "", lang = "en") {

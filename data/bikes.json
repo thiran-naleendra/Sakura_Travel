@@ -1,20 +1,90 @@
 [
   {
-    "id": "bike-draft",
-    "slug": "bike-draft",
-    "path": "bike-rental.html",
+    "id": "yamaha-ray-zr",
+    "slug": "yamaha-ray-zr",
+    "active": true,
     "title": {
-      "en": "Motorbike and scooter rentals",
-      "ja": "バイク・スクーターレンタル"
+      "en": "Yamaha Ray ZR",
+      "ja": "Yamaha Ray ZR"
     },
-    "active": false,
+    "type": "scooter",
+    "dailyRate": null,
+    "weeklyRate": null,
+    "currency": "LKR",
+    "image": "assets/images/services/yamaha-ray-zr-fleet.webp",
+    "alt": {
+      "en": "Blue and grey Yamaha Ray ZR scooter",
+      "ja": "青とグレーのヤマハ Ray ZR スクーター"
+    },
     "description": {
-      "en": "",
-      "ja": ""
+      "en": "A sporty step-through scooter for short rides between Mirissa’s beaches and cafés.",
+      "ja": "ミリッサのビーチやカフェ巡りに向いたスポーティーなスクーターです。"
+    }
+  },
+  {
+    "id": "honda-dio",
+    "slug": "honda-dio",
+    "active": true,
+    "title": {
+      "en": "Honda Dio",
+      "ja": "Honda Dio"
     },
-    "price": null,
-    "currency": null,
-    "durationMinutes": null,
-    "capacity": null
+    "type": "scooter",
+    "dailyRate": null,
+    "weeklyRate": null,
+    "currency": "LKR",
+    "image": "assets/images/services/honda-dio-fleet.webp",
+    "alt": {
+      "en": "White Honda Dio scooter",
+      "ja": "白いホンダ Dio スクーター"
+    },
+    "description": {
+      "en": "A compact scooter for getting around town and stopping at local markets.",
+      "ja": "街中の移動や市場へのお出かけに便利なコンパクトスクーターです。"
+    }
+  },
+  {
+    "id": "tvs-ntorq",
+    "slug": "tvs-ntorq",
+    "active": true,
+    "title": {
+      "en": "TVS NTORQ",
+      "ja": "TVS NTORQ"
+    },
+    "type": "scooter",
+    "dailyRate": null,
+    "weeklyRate": null,
+    "currency": "LKR",
+    "image": "assets/images/services/tvs-ntorq-fleet.webp",
+    "alt": {
+      "en": "Blue and black TVS NTORQ scooter",
+      "ja": "青と黒の TVS NTORQ スクーター"
+    },
+    "description": {
+      "en": "A scooter with angular styling and a broad seat for your coastal outings.",
+      "ja": "シャープなデザインと幅広のシートが特徴の、海沿いの散策にぴったりのスクーターです。"
+    }
+  },
+  {
+    "id": "yamaha-fz",
+    "slug": "yamaha-fz",
+    "active": true,
+    "title": {
+      "en": "Yamaha FZ",
+      "ja": "Yamaha FZ"
+    },
+    "type": "motorcycle",
+    "dailyRate": null,
+    "weeklyRate": null,
+    "currency": "LKR",
+    "image": "assets/images/services/yamaha-fz-fleet.webp",
+    "alt": {
+      "en": "Black and silver Yamaha FZ motorcycle",
+      "ja": "黒とシルバーのヤマハ FZ バイク"
+    },
+    "description": {
+      "en": "A street motorcycle for experienced riders who prefer a manual gearbox.",
+      "ja": "マニュアル操作を好むライダー向けのストリートバイクです。"
+    }
   }
 ]

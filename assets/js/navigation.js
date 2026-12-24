@@ -1,3 +1,4 @@
+import { loadData } from "./data-loader.js";
 import { language, languageLink } from "./language.js";
 
 const japanese = language === "ja";
@@ -6,7 +7,18 @@ export function initNavigation() {
   const header = document.querySelector("body > header");
   const main = document.querySelector("main");
   const nav = header.querySelector("nav");
+  const home = header.querySelector("a").href;
   languageLink(header);
+  const quick = header.querySelector(".quick");
+  if (quick) {
+    import("./whatsapp.js").then(({ inquiryLink }) =>
+      inquiryLink("custom-tour", "", language)
+    ).then(url => {
+      if (!url) return;
+      quick.href = url;
+      quick.dataset.service = "custom-tour";
+    }).catch(console.warn);
+  }
   const skip = document.createElement("a");
   main.id ||= "main";
   main.tabIndex = -1;
@@ -46,8 +58,52 @@ export function initNavigation() {
     }
   });
   document.addEventListener("click", event => {
-    if (!desktop.matches && !nav.hidden && !toggle.contains(event.target)) setOpen(false);
+    if (!desktop.matches && !nav.hidden && (!header.contains(event.target) || event.target.closest('a'))) setOpen(false);
   });
 
-  return document.querySelector("body > footer");
+  const footer = document.querySelector("body > footer");
+  addServices(nav, footer, home).catch(console.warn);
+  return footer;
+}
+
+async function addServices(nav, footer, home) {
+  const group = (await loadData("navigation")).find(item => item.id === "services");
+  if (!group) return;
+  const menu = document.createElement("details");
+  menu.className = "service-menu";
+  const toggle = document.createElement("summary");
+  toggle.textContent = group.title[language];
+  const list = document.createElement("div");
+  const foot = document.createElement("nav");
+  foot.className = "service-links";
+  foot.setAttribute("aria-label", group.title[language]);
+  const overview = nav.querySelector('[href$="#services"]');
+  if (overview) {
+    overview.replaceWith(menu);
+    overview.textContent = japanese ? "サービス一覧" : "All services";
+    list.append(overview);
+  } else nav.firstElementChild.after(menu);
+  for (const item of group.children) {
+    const link = document.createElement("a");
+    link.href = new URL(item.path, home);
+    link.textContent = item.title[language];
+    if (link.pathname === location.pathname) link.setAttribute("aria-current", "page");
+    list.append(link);
+    foot.append(link.cloneNode(true));
+  }
+  menu.append(toggle, list);
+  footer.append(foot);
+  menu.addEventListener("keydown", event => {
+    if (event.key === "Escape" && menu.open) {
+      event.stopPropagation();
+      menu.open = false;
+      toggle.focus();
+    }
+  });
+  document.addEventListener("click", event => {
+    if (!menu.contains(event.target) || event.target.closest("a")) menu.open = false;
+  });
+  menu.addEventListener("focusout", event => {
+    if (!menu.contains(event.relatedTarget)) menu.open = false;
+  });
 }

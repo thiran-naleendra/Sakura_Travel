@@ -9,6 +9,51 @@
     }
   },
   {
+    "id": "services",
+    "title": {
+      "en": "Services",
+      "ja": "サービス"
+    },
+    "children": [
+      {
+        "id": "bike-rental",
+        "slug": "bike-rental",
+        "path": "bike-rental.html",
+        "title": {
+          "en": "Bike & Tuk-Tuk Rentals",
+          "ja": "バイク・トゥクトゥクレンタル"
+        }
+      },
+      {
+        "id": "whale-watching",
+        "slug": "whale-watching",
+        "path": "whale-watching.html",
+        "title": {
+          "en": "Whale watching",
+          "ja": "ホエールウォッチング"
+        }
+      },
+      {
+        "id": "safari-packages",
+        "slug": "safari-packages",
+        "path": "safari-packages.html",
+        "title": {
+          "en": "Wildlife safaris",
+          "ja": "野生動物サファリ"
+        }
+      },
+      {
+        "id": "airport-transfers",
+        "slug": "airport-transfers",
+        "path": "airport-transfers.html",
+        "title": {
+          "en": "Airport transfers",
+          "ja": "空港送迎"
+        }
+      }
+    ]
+  },
+  {
     "id": "destinations-index",
     "slug": "index",
     "path": "destinations/index.html",

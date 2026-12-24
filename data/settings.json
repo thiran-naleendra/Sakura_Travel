@@ -1,8 +1,9 @@
 {
   "name": "Sakura Travel",
   "location": "Mirissa, Sri Lanka",
-  "whatsapp": null,
+  "whatsapp": "94775754704",
   "googleMapsUrl": null,
   "domain": "https://sakura.example/",
-  "ga4": "G-XXXXXXXXXX"
+  "ga4": "G-XXXXXXXXXX",
+  "whatsappLocal": "0775754704"
 }

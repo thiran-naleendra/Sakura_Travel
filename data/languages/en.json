@@ -1,5 +1,10 @@
 {
   "home": "Home",
   "wait": "This page is in preparation.",
-  "inquiry": "Ask on WhatsApp"
+  "inquiry": "Ask on WhatsApp",
+  "askPrice": "Ask Price on WhatsApp",
+  "contactPrice": "Contact for Price",
+  "inquire": "Inquire on WhatsApp",
+  "perDay": " / day",
+  "photoPending": "Model photo pending"
 }

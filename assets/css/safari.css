@@ -1,0 +1,47 @@
+
+#safari-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem;
+  margin: 1.6rem 0;
+  align-items: center;
+}
+#safari-filters[hidden] { display: none; }
+#safari-filters button, #safaris summary {
+  background: white;
+  color: var(--ocean);
+  border: 1px solid #91aca4;
+  border-radius: 2rem;
+  padding: .7rem 1rem;
+  min-height: 44px;
+  font: inherit;
+  font-size: .9rem;
+  cursor: pointer;
+  text-align: center;
+}
+#safari-filters button[aria-pressed="true"], #safaris summary:hover {
+  background: var(--ocean);
+  color: white;
+}
+#safaris { grid-template-columns: repeat(auto-fit,minmax(min(100%,20rem),1fr)); }
+#safaris .offer { position: relative; }
+#safaris .offer[hidden] { display: none; }
+#safaris .safari-type {
+  position: absolute;
+  top: 1rem;
+  left: 0;
+  background: var(--ocean);
+  color: white;
+  padding: .35rem .85rem;
+  border-radius: 2rem;
+}
+#safaris .park { font-size: .95rem; }
+#safaris details > :not(summary) { display: block; margin: 1rem 0 0; }
+#safaris details ol { padding-left: 1.4rem; }
+#safaris li::marker { color: var(--ocean); }
+#safaris details a { text-decoration: underline; }
+#safaris .button { padding-inline: .6rem; }
+#safaris:has(details[open]) { align-items: start; }
+@media (prefers-reduced-motion: no-preference) {
+  #safaris summary, #safari-filters button { transition: background-color .2s, color .2s; }
+}

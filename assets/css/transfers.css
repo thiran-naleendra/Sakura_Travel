@@ -1,1 +1,30 @@
-/* Reserved for transfers styles. */
+#custom-transfer {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 5rem;
+}
+#custom-transfer img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-block: 1.5rem;
+  border-radius: var(--radius);
+}
+#custom-quote { display: block; }
+#custom-quote fieldset {
+  min-inline-size: 0;
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+#custom-quote .pair { row-gap: 0; }
+#custom-quote .button {
+  width: 100%;
+  margin-top: 1rem;
+  white-space: normal;
+}
+#custom-quote [role=status]:empty { display: none; }
+@media (max-width: 40rem) {
+  #custom-quote .pair { grid-template-columns: 1fr; }
+}

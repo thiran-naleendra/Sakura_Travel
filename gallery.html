@@ -27,7 +27,7 @@
   <meta name="twitter:image" content="https://sakura.example/assets/images/destinations/anuradhapura.webp">
   <meta name="twitter:image:alt" content="White stupa beyond a green field">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://sakura.example/"},{"@type":"ListItem","position":2,"name":"Sri Lanka in pictures","item":"https://sakura.example/gallery.html"}]}</script>
-  <link rel="icon" href="favicon.svg">
+  <link rel="icon" href="favicon.ico">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
   <link rel="preload" as="font" href="assets/fonts/poppins/latin-700.woff2" type="font/woff2" crossorigin>
@@ -35,18 +35,22 @@
   <script type="module" fetchpriority="low" src="assets/js/main.js"></script>
   <link rel="stylesheet" href="assets/css/blog.css">
   <script type="module" fetchpriority="low" src="assets/js/gallery.js"></script>
+  <link rel="stylesheet" href="assets/css/navigation.css">
 </head>
 <body>
   <header>
-    <a href="index.html">Sakura Travel</a>
-    <nav id="primary-menu" aria-label="Main">
-      <a href="tours.html">Tours</a>
-      <a href="destinations/index.html">Destinations</a>
-      <a href="blog/index.html">Travel blog</a>
-      <a href="contact.html">Contact</a>
-      
-    </nav>
-    <a class="language" lang="ja" hreflang="ja" aria-label="日本語に切り替える" href="ja/gallery.html">日本語</a>
+  <a href="index.html"><img class="brand-mark" src="apple-touch-icon.png" alt="" width="48" height="48">Sakura Travel</a>
+  <nav id="primary-menu" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="tours.html">Tours</a>
+    <a href="index.html#services">Services</a>
+    <a href="destinations/index.html">Destinations</a>
+    <a href="about.html">About us</a>
+    <a href="contact.html">Contact</a>
+    
+  </nav>
+    <a class="button quick" href="contact.html"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17a10 10 0 1 1 4 4l-6 1z M8 7q-2 3 3 7t6 1l-3-2-1 1-4-4 1-1z"/></svg><span>WhatsApp</span></a>
+    <a class="language" lang="ja" hreflang="ja" aria-label="日本語に切り替える" href="ja/gallery.html"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h20M12 2q-8 10 0 20 8-10 0-20"/></svg>日本語</a>
     <button type="button" class="menu-toggle" aria-controls="primary-menu" aria-expanded="false">Menu</button>
   </header>
   <main class="editorial">
@@ -68,8 +72,7 @@
 <button data-category="4"><picture><source type="image/avif" srcset="assets/images/destinations/udawalawe-480.avif 480w, assets/images/destinations/udawalawe-800.avif 800w, assets/images/destinations/udawalawe-1080.avif 1080w" sizes="auto, (max-width: 42rem) 90vw, (max-width: 64rem) 45vw, 380px"><img fetchpriority="low" sizes="auto" width="1080" height="720" loading="lazy" decoding="async" src="assets/images/destinations/udawalawe.webp" alt="Elephant and calf among the trees"></picture><span>Udawalawe</span></button>
 <button data-category="4"><picture><source type="image/avif" srcset="assets/images/destinations/yala-480.avif 480w, assets/images/destinations/yala-800.avif 800w, assets/images/destinations/yala-1080.avif 1080w" sizes="auto, (max-width: 42rem) 90vw, (max-width: 64rem) 45vw, 380px"><img fetchpriority="low" sizes="auto" width="1080" height="720" loading="lazy" decoding="async" src="assets/images/destinations/yala.webp" alt="Leopard walking along a sandy track"></picture><span>Yala</span></button></div>
 <dialog aria-labelledby="caption"><form method="dialog"><button autofocus>Close ×</button></form><figure></figure><div class="actions"><button id="prev" aria-label="Previous">←</button><span id="caption" aria-live="polite"></span><button id="next" aria-label="Next">→</button></div></dialog>
-<details><summary>Photo credits · Unsplash</summary><p><a href="https://unsplash.com/photos/green-grass-field-with-trees-under-white-clouds-during-daytime-UeSfcl4xreE">Izuru Kannagara</a> · <a href="https://unsplash.com/photos/a-wooden-deck-with-a-table-and-chairs-on-it-lFoxOjSqPhY">Dinuka Lankaloka</a> · <a href="https://unsplash.com/photos/a-view-of-a-city-with-tall-buildings-rxMPvBoo8Vc">Zoshua Colah</a> · <a href="https://unsplash.com/photos/woman-in-brown-dress-sitting-on-floor-bkfBxbI7a1g">Agnieszka Stankiewicz</a> · <a href="https://unsplash.com/photos/coconut-palm-tree-near-sea-shore-during-daytime-P7sT0tzukYk">Achref Kachti</a> · <a href="https://unsplash.com/photos/a-white-building-with-a-gold-roof-with-temple-of-the-tooth-in-the-background-40uQmE9Zq8g">Chathura Anuradha Subasinghe</a> · <a href="https://unsplash.com/photos/green-leafed-plant-poadBPsShxg">Yasasi Rajapakse</a> · <a href="https://unsplash.com/photos/a-large-stone-structure-with-a-statue-on-top-of-it-NjELNF_q4UY">Birendra Padmaperuma</a> · <a href="https://unsplash.com/photos/man-in-black-jacket-walking-on-beach-during-daytime-L9GKXQwpadw">Jannes Jacobs</a> · <a href="https://unsplash.com/photos/gray-elephant-on-green-grass-during-daytime-QbFYIRbxhdk">Riccardo Chiarini</a> · <a href="https://unsplash.com/photos/a-large-leopard-walking-across-a-dirt-field-3TwThGdEUZA">Geoff Brooks</a> · <a href="https://unsplash.com/photos/a-body-of-water-with-trees-on-the-side-hgiby6qxvpc">Siarhei Palishchuk</a> · <a href="https://unsplash.com/photos/palm-trees-on-beach-shore-during-daytime-iduEaeBB_rQ">Dinuka Lankaloka</a> · <a href="https://unsplash.com/photos/blue-and-white-train-on-rail-tracks-Dw9dWTzzsUE">Adam Vandermeer</a> · <a href="https://unsplash.com/photos/sigiriya-rock-fortress-in-sri-lanka-smUAKwMT8XA">Dylan Shaw</a> · <a href="https://unsplash.com/photos/elephant-on-green-grass-field-during-daytime-G55o7kwkBdM">Silver Ringvee</a> · <a href="https://unsplash.com/photos/white-lighthouse-on-a-coastal-path-with-palm-trees-_S0lLfavrFc">Sergei Gussev</a> · <a href="https://unsplash.com/photos/green-and-brown-mountains-under-blue-sky-during-daytime-tjrJCBj1fs4">Tom Nicholson</a> · <a href="https://unsplash.com/photos/stilt-fishermen-on-sri-lanka-coast-Qx8_d5dGhrs">Daniel Klein</a> · <a href="https://unsplash.com/photos/people-gathering-on-street-near-house-LAj-XlHP6Rs">Chathura indika</a> · <a href="https://unsplash.com/photos/silhouette-of-person-surfing-on-sea-during-sunset-ib1INtxbXc8">Kevin Olson</a> · <a href="https://unsplash.com/photos/woman-in-black-bikini-holding-white-surfboard-walking-on-seashore-during-daytime-ScBHbYokiQE">Kevin Olson</a> · <a href="https://unsplash.com/photos/blue-train-on-nine-arches-bridge-jpTT_SAU034">Hendrik Cornelissen</a></p></details>
   </main>
-  <footer>Sakura Travel · Mirissa, Sri Lanka<nav data-site-links aria-label="Footer"><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="privacy-policy.html">Privacy</a><a href="terms-and-conditions.html">Terms</a></nav></footer>
+  <footer>Sakura Travel · Mirissa, Sri Lanka<nav data-site-links aria-label="Footer"><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="privacy-policy.html">Privacy</a><a href="terms-and-conditions.html">Terms</a><a href="credits.html">Photo licenses</a></nav></footer>
 </body>
 </html>

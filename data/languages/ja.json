@@ -1,5 +1,10 @@
 {
   "home": "ホーム",
   "wait": "このページは準備中です。",
-  "inquiry": "WhatsAppで問い合わせる"
+  "inquiry": "WhatsAppで問い合わせる",
+  "askPrice": "WhatsAppで料金を確認",
+  "contactPrice": "料金はお問い合わせください",
+  "inquire": "WhatsAppで相談する",
+  "perDay": " / 日",
+  "photoPending": "車両写真は準備中です"
 }

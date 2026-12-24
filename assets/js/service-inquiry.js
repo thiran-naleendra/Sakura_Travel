@@ -50,15 +50,16 @@ export async function prepare(update) {
     if (button.disabled || !form.reportValidity()) return;
     const lines = [];
     for (const input of fields) {
-      if (!input.name || !input.value.trim()) continue;
+      if (input.disabled || !input.name || !input.value.trim()) continue;
       const label = input.labels[0].querySelector("span").textContent;
       const value = input.selectedOptions ? input.selectedOptions[0].text : input.value.trim();
       lines.push(label + " · " + value);
     }
     if (estimate.textContent) lines.push(estimate.textContent);
-    const href = await inquiryLink(service, lines.join("\n"), language);
+    const selectedService = form.dataset.service || service;
+    const href = await inquiryLink(selectedService, lines.join("\n"), language);
     if (href) {
-      trackInquiry(service);
+      trackInquiry(selectedService);
       location.assign(href);
     }
   });

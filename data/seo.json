@@ -1,37 +1,35 @@
 {
-    "structuredData": {
-        "@context": "https://schema.org",
-        "@type": "TravelAgency",
-        "name": "Sakura Travel",
-        "url": "https://sakura.example/",
-        "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Mirissa",
-            "addressCountry": "LK"
-        },
-        "@id": "https://sakura.example/#agency",
-        "areaServed": "Sri Lanka"
+  "structuredData": {
+    "@context": "https://schema.org",
+    "@type": "TravelAgency",
+    "name": "Sakura Travel",
+    "url": "https://sakura.example/",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Mirissa",
+      "addressCountry": "LK"
     },
-    "searchConsole": "REPLACE_WITH_SEARCH_CONSOLE_TOKEN",
-    "analyticsEnabled": false,
-    "excludedPaths": [
-        "404.html",
-        "contact.html",
-        "privacy-policy.html",
-        "terms-and-conditions.html",
-        "reviews.html",
-        "tour-guide.html",
-        "airport-transfers.html",
-        "bike-rental.html",
-        "tours/10-day-tour.html",
-        "tours/3-day-tour.html",
-        "tours/5-day-tour.html",
-        "tours/7-day-tour.html",
-        "tours/cultural-triangle-tour.html",
-        "tours/ella-day-tour.html",
-        "tours/galle-day-tour.html",
-        "tours/mirissa-day-tour.html",
-        "tours/udawalawe-safari.html",
-        "tours/yala-safari.html"
-    ]
+    "@id": "https://sakura.example/#agency",
+    "areaServed": "Sri Lanka"
+  },
+  "searchConsole": "REPLACE_WITH_SEARCH_CONSOLE_TOKEN",
+  "analyticsEnabled": false,
+  "excludedPaths": [
+    "404.html",
+    "contact.html",
+    "privacy-policy.html",
+    "terms-and-conditions.html",
+    "reviews.html",
+    "tour-guide.html",
+    "tours/10-day-tour.html",
+    "tours/3-day-tour.html",
+    "tours/5-day-tour.html",
+    "tours/7-day-tour.html",
+    "tours/cultural-triangle-tour.html",
+    "tours/ella-day-tour.html",
+    "tours/galle-day-tour.html",
+    "tours/mirissa-day-tour.html",
+    "tours/udawalawe-safari.html",
+    "tours/yala-safari.html"
+  ]
 }

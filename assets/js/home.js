@@ -1,38 +1,57 @@
 import { language } from "./language.js";
-
 import { afterPaint } from "./utilities.js";
+import { loadData } from "./data-loader.js";
+import { inquiryLink } from "./whatsapp.js";
 
 const ja = language === "ja";
-const dialog = document.querySelector("dialog");
-for (const link of document.querySelectorAll('header a[href^="#"]')) {
-  link.removeAttribute("aria-current");
-  link.addEventListener("click", () => {
-    const menu = document.querySelector(".menu-toggle");
-    if (menu && !menu.hidden) menu.click();
+const t = (en, jp) => ja ? jp : en;
+const dialog = document.querySelector("#photos dialog");
+for (const link of document.querySelectorAll(".gallery a")) {
+  link.addEventListener("click", event => {
+    if (event.metaKey || event.ctrlKey || !dialog.showModal) return;
+    event.preventDefault();
+    const image = dialog.querySelector("img");
+    image.src = link.href;
+    image.alt = link.querySelector("img").alt;
+    dialog.querySelector("#caption").textContent = image.alt;
+    dialog.showModal();
   });
 }
+dialog.addEventListener("click", event => {
+  if (event.target === dialog) dialog.close();
+});
 
-const inquiryControls = document.querySelectorAll(".inquiry");
-for (const button of inquiryControls) {
-  button.addEventListener("click", () => dialog.showModal());
-}
+afterPaint(() => {
+  inquiryLink("custom-tour", "", language).then(url => {
+    if (!url) return;
+    for (const link of document.querySelectorAll(".inquiry")) {
+      link.href = url;
+      link.dataset.service = "custom-tour";
+    }
+    const number = new URL(url).pathname.slice(1).replace(/^(94)(\d{2})(\d{3})(\d{4})$/, "+$1 $2 $3 $4");
+    document.querySelector(".number").textContent = "WhatsApp · " + number;
+  }).catch(console.warn);
 
-afterPaint(async () => {
-  const [{ inquiryButton }, { loadData }] = await Promise.all([
-    import("./whatsapp.js"), import("./data-loader.js")
-  ]);
-  for (const button of inquiryControls) {
-    inquiryButton("custom-tour", "", language).then(link => {
-      if (!link) return;
-      link.classList.add("inquiry");
-      link.replaceChildren(...button.childNodes);
-      button.replaceWith(link);
-    }).catch(console.warn);
-  }
-  
+  loadData("tours").then(tours => {
+    for (const label of document.querySelectorAll("[data-tour]")) {
+      const tour = tours.find(item => item.slug === label.dataset.tour);
+      if (tour?.active && tour.price > 0 && tour.currency) label.textContent = tour.currency + " " + tour.price.toLocaleString("en-US");
+    }
+  }).catch(console.warn);
+  loadData("airport-transfers").then(rows => {
+    const car = rows.find(item => item.active && item.id === "airport-pickup" && item.vehicleId === "private-car");
+    if (car?.price > 0) document.querySelector('[data-fare="airport"]').textContent =
+      t("Airport to Mirissa private car: ", "空港からミリッサまで専用車：") + car.currency + " " + car.price.toLocaleString("en-US");
+  }).catch(console.warn);
+  loadData("tuk-tuks").then(rows => {
+    const tuk = rows.find(item => item.active && item.dailyRate > 0);
+    if (tuk) document.querySelector('[data-fare="tuk"]').textContent =
+      t("From ", "1日 ") + tuk.currency + " " + tuk.dailyRate.toLocaleString("en-US") + t(" per day", "〜");
+  }).catch(console.warn);
   loadData("reviews").then(records => {
     const reviews = records.filter(item => item.active && item.verified && item.text?.[language]);
     if (!reviews.length) return;
+    document.querySelector("#reviews").parentElement.hidden = false;
     document.querySelector("#reviews").replaceChildren(...reviews.map(item => {
       const quote = document.createElement("blockquote");
       quote.textContent = item.text[language];
@@ -63,28 +82,37 @@ document.querySelectorAll(".slider button").forEach((button, index) => {
   });
 });
 
-// Approximate town centers until editorial coordinates are supplied.
-const centers = { mirissa: [5.95,80.46], ella: [6.87,81.05], sigiriya: [7.96,80.76], galle: [6.03,80.22] };
 const panel = document.querySelector("#map");
-
+const fallback = document.querySelector("#map-list");
 async function showMap() {
-  const { loadData } = await import("./data-loader.js");
   const { createMap } = await import("./leaflet.js");
-  const [places, { L, map }] = await Promise.all([loadData("destinations"), createMap(panel, true)]);
-  const points = [];
+  const places = await loadData("destinations");
+  const { L, map } = await createMap(panel, true);
+  // Keep the guides in place until the visible tiles have actually loaded.
+  map.eachLayer(layer => {
+    if (!(layer instanceof L.TileLayer)) return;
+    layer.on("load", () => {
+      const tiles = [...layer.getContainer().querySelectorAll("img")];
+      const ready = tiles.length > 0 && tiles.every(tile => tile.naturalWidth > 0);
+      panel.classList.toggle("ready", ready);
+      fallback.hidden = ready;
+    });
+  });
   for (const card of document.querySelectorAll("[data-place]")) {
     const place = places.find(item => item.slug === card.dataset.place);
-    if (!place) continue;
-    const coords = [place.latitude, place.longitude];
-    const point = coords.every(Number.isFinite) ? coords : centers[place.slug];
-    points.push(point);
+    if (!place || ![place.latitude, place.longitude].every(Number.isFinite)) continue;
     const link = document.createElement("a");
     link.href = card.href;
     link.textContent = place.title[language];
-    const marker = L.marker(point, { alt: link.textContent }).addTo(map).bindPopup(link);
+    const marker = L.marker([place.latitude, place.longitude], { alt: link.textContent }).addTo(map).bindPopup(link);
     card.addEventListener("mouseenter", () => marker.openPopup());
   }
-  map.fitBounds([[5.85,79.6],[9.85,81.95], ...points], { padding: [12,12] });
+  const fit = () => {
+    map.invalidateSize({ pan: false });
+    map.fitBounds([[5.85,79.55],[9.85,81.95]], { padding: [14,14], animate: false });
+  };
+  fit();
+  if ("ResizeObserver" in window) new ResizeObserver(fit).observe(panel);
 }
 
 if ("IntersectionObserver" in window) {

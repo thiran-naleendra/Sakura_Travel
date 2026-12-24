@@ -62,4 +62,12 @@
   <url><loc>https://sakura.example/ja/gallery.html</loc></url>
   <url><loc>https://sakura.example/ja/tours.html</loc></url>
   <url><loc>https://sakura.example/tours.html</loc></url>
+  <url><loc>https://sakura.example/bike-rental.html</loc></url>
+  <url><loc>https://sakura.example/whale-watching.html</loc></url>
+  <url><loc>https://sakura.example/safari-packages.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sakura.example/airport-transfers.html</loc></url>
+  <url><loc>https://sakura.example/ja/bike-rental.html</loc></url>
+  <url><loc>https://sakura.example/ja/whale-watching.html</loc></url>
+  <url><loc>https://sakura.example/ja/safari-packages.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://sakura.example/ja/airport-transfers.html</loc></url>
 </urlset>

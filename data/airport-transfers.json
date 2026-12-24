@@ -4,17 +4,40 @@
     "slug": "pickup",
     "path": "airport-transfers.html",
     "title": {
-      "en": "Airport pickup",
-      "ja": "空港でのお迎え"
+      "en": "Colombo → Mirissa",
+      "ja": "Colombo空港 → ミリッサ"
     },
-    "active": false,
+    "active": true,
     "description": {
-      "en": "",
-      "ja": ""
+      "en": "Private Car · One way from Bandaranaike International Airport to Mirissa. Other vehicles and return transfers are quoted separately.",
+      "ja": "バンダラナイケ国際空港からミリッサまでの専用車片道料金です。復路や他の車種は別途お見積もりします。"
     },
-    "price": null,
-    "currency": null,
-    "durationMinutes": null
+    "price": 28000,
+    "currency": "LKR",
+    "durationMinutes": null,
+    "origin": {
+      "en": "Bandaranaike International Airport (CMB)",
+      "ja": "バンダラナイケ国際空港（CMB）"
+    },
+    "destination": {
+      "en": "Mirissa",
+      "ja": "ミリッサ"
+    },
+    "vehicleId": "private-car",
+    "vehicle": {
+      "en": "Private Car",
+      "ja": "専用車"
+    },
+    "image": "assets/images/hero/home-3-sm.webp",
+    "alt": {
+      "en": "Mirissa coastline",
+      "ja": "ミリッサの海岸"
+    },
+    "originAliases": [
+      "CMB",
+      "Bandaranaike International Airport",
+      "バンダラナイケ国際空港"
+    ]
   },
   {
     "id": "airport-drop-off",
@@ -32,5 +55,54 @@
     "price": null,
     "currency": null,
     "durationMinutes": null
+  },
+  {
+    "id": "custom-transfer",
+    "enabled": true,
+    "path": "airport-transfers.html#custom-transfer",
+    "title": {
+      "en": "Your Journey, Your Destination",
+      "ja": "ご希望の目的地まで、あなただけの送迎プラン"
+    },
+    "description": {
+      "en": "Travel comfortably to any destination in Sri Lanka with a private airport transfer tailored to your requirements. Contact Sakura Travel for a personalized quotation.",
+      "ja": "スリランカ国内のご希望の目的地まで、お客様の旅程に合わせた専用車で快適にお送りします。お見積もりはサクラトラベルへお気軽にご相談ください。"
+    },
+    "price": null,
+    "currency": "LKR",
+    "image": "assets/images/services/airport-transfer.webp",
+    "source": "https://unsplash.com/photos/black-sedan-parked-in-parking-lot-fzDBp05S9dk",
+    "transferTypes": [
+      {
+        "en": "Airport Pickup",
+        "ja": "空港からのお迎え"
+      },
+      {
+        "en": "Airport Drop-off",
+        "ja": "空港へのお送り"
+      },
+      {
+        "en": "Custom Private Transfer",
+        "ja": "ご希望の区間の専用車送迎"
+      }
+    ],
+    "vehicleTypes": [
+      {
+        "en": "Car",
+        "ja": "乗用車"
+      },
+      {
+        "en": "Mini Van",
+        "ja": "ミニバン"
+      },
+      {
+        "en": "KDH Van",
+        "ja": "KDHバン"
+      },
+      {
+        "en": "Other",
+        "ja": "その他"
+      }
+    ]
   }
 ]

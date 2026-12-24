@@ -4,9 +4,9 @@
   <!-- 翻訳確認待ち：公開前に日本語担当の事業主が内容をご確認ください。 -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ミリッサの空港送迎｜お迎え・お送り | Sakura Travel</title>
-  <meta name="description" content="ミリッサと空港間の送迎をご相談ください。ご利用日、乗車地、目的地、人数、荷物の個数をもとに、車種や送迎料金をお問い合わせいただけます。">
-  <meta name="robots" content="noindex,follow">
+  <title>コロンボ空港からミリッサへの専用車送迎 | Sakura Travel</title>
+  <meta name="description" content="コロンボのバンダラナイケ国際空港（CMB）からミリッサへの専用車送迎。片道料金をご確認ください。復路は別途お見積もりします。">
+  <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://sakura.example/ja/airport-transfers.html">
   <link rel="alternate" hreflang="en" href="https://sakura.example/airport-transfers.html">
   <link rel="alternate" hreflang="ja" href="https://sakura.example/ja/airport-transfers.html">
@@ -15,20 +15,20 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:locale:alternate" content="en_US">
-  <meta property="og:title" content="ミリッサの空港送迎｜お迎え・お送り | Sakura Travel">
-  <meta property="og:description" content="ミリッサと空港間の送迎をご相談ください。ご利用日、乗車地、目的地、人数、荷物の個数をもとに、車種や送迎料金をお問い合わせいただけます。">
+  <meta property="og:title" content="コロンボ空港からミリッサへの専用車送迎 | Sakura Travel">
+  <meta property="og:description" content="コロンボのバンダラナイケ国際空港（CMB）からミリッサへの専用車送迎。片道料金をご確認ください。復路は別途お見積もりします。">
   <meta property="og:url" content="https://sakura.example/ja/airport-transfers.html">
   <meta property="og:image" content="https://sakura.example/assets/images/hero/home-3.webp">
   <meta property="og:image:width" content="1920">
   <meta property="og:image:height" content="1080">
   <meta property="og:image:alt" content="ミリッサの海岸">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="ミリッサの空港送迎｜お迎え・お送り | Sakura Travel">
-  <meta name="twitter:description" content="ミリッサと空港間の送迎をご相談ください。ご利用日、乗車地、目的地、人数、荷物の個数をもとに、車種や送迎料金をお問い合わせいただけます。">
+  <meta name="twitter:title" content="コロンボ空港からミリッサへの専用車送迎 | Sakura Travel">
+  <meta name="twitter:description" content="コロンボのバンダラナイケ国際空港（CMB）からミリッサへの専用車送迎。片道料金をご確認ください。復路は別途お見積もりします。">
   <meta name="twitter:image" content="https://sakura.example/assets/images/hero/home-3.webp">
   <meta name="twitter:image:alt" content="ミリッサの海岸">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://sakura.example/ja/"},{"@type":"ListItem","position":2,"name":"空港送迎","item":"https://sakura.example/ja/airport-transfers.html"}]}</script>
-  <link rel="icon" href="../favicon.svg">
+  <link rel="icon" href="../favicon.ico">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
   <link rel="manifest" href="../site.webmanifest">
   <link rel="preload" as="font" href="../assets/fonts/poppins/latin-700.woff2" type="font/woff2" crossorigin>
@@ -38,31 +38,46 @@
   <link rel="stylesheet" href="../assets/css/map.css">
   <script type="module" fetchpriority="low" src="../assets/js/transfers.js"></script>
   <script type="module" fetchpriority="low" src="../assets/js/main.js"></script>
+  <link rel="stylesheet" href="../assets/css/offers.css">
+  <script type="module" src="../assets/js/service-cards.js"></script>
+  <link rel="stylesheet" href="../assets/css/transfers.css">
+  <link rel="stylesheet" href="../assets/css/navigation.css">
 </head>
 <body data-service="airport-transfers">
   <header>
-    <a href="../ja/index.html">Sakura Travel</a>
-    <nav id="primary-menu" aria-label="メニュー">
-      <a href="../ja/tours.html">ツアー一覧</a>
-      <a href="../ja/destinations/index.html">観光地一覧</a>
-      <a href="../ja/blog/index.html">旅のブログ</a>
-      <a href="../ja/contact.html">お問い合わせ</a>
-      
-    </nav>
-    <a class="language" lang="en" hreflang="en" aria-label="Switch to English" href="../airport-transfers.html">English</a>
+  <a href="../ja/index.html"><img class="brand-mark" src="../apple-touch-icon.png" alt="" width="48" height="48">Sakura Travel</a>
+  <nav id="primary-menu" aria-label="メニュー">
+    <a href="../ja/index.html">ホーム</a>
+    <a href="../ja/tours.html">ツアー</a>
+    <a href="../ja/index.html#services">サービス</a>
+    <a href="../ja/destinations/index.html">観光地</a>
+    <a href="../ja/about.html">私たちについて</a>
+    <a href="../ja/contact.html">お問い合わせ</a>
+    
+  </nav>
+    <a class="button quick" href="../ja/contact.html"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17a10 10 0 1 1 4 4l-6 1z M8 7q-2 3 3 7t6 1l-3-2-1 1-4-4 1-1z"/></svg><span>WhatsApp</span></a>
+    <a class="language" lang="en" hreflang="en" aria-label="Switch to English" href="../airport-transfers.html"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h20M12 2q-8 10 0 20 8-10 0-20"/></svg>English</a>
     <button type="button" class="menu-toggle" aria-controls="primary-menu" aria-expanded="false">メニュー</button>
   </header>
   <main>
     <nav aria-label="パンくず"><a href="../ja/index.html">ホーム</a> / <span aria-current="page">空港送迎</span></nav>
     <div class="cover">
       <picture><source type="image/avif" srcset="../assets/images/hero/home-3-480.avif 480w, ../assets/images/hero/home-3-800.avif 800w, ../assets/images/hero/home-3-1280.avif 1280w, ../assets/images/hero/home-3-1920.avif 1920w" sizes="(max-width: 45rem) 100vw, (max-width: 82rem) 90vw, 1184px"><img fetchpriority="high" width="1920" height="1080" src="../assets/images/hero/home-3.webp" alt="ミリッサの海岸"></picture>
-      <div><small>Mirissa · Sri Lanka</small><h1>ミリッサの空港送迎</h1><p>スリランカの空港送迎。乗車地、目的地、人数、荷物をお知らせいただき、車種と料金をご相談ください。</p></div>
+      <div><small>Mirissa · Sri Lanka</small><h1>コロンボ空港からミリッサへ</h1><p>コロンボのバンダラナイケ国際空港（CMB）からミリッサへの専用車送迎。片道料金をご確認ください。復路は別途お見積もりします。</p></div>
     </div>
+    <section aria-labelledby="offer-heading">
+      <h2 id="offer-heading">専用車・片道</h2>
+      <p>この料金をご希望の場合は、空港でのお迎えと専用車を選び、乗車地にCMB、目的地にミリッサとご入力ください。</p>
+      <p><a href="#custom-transfer">ご希望の区間のお見積もりはこちら ↓</a></p>
+      <div class="offers" data-offers="airport-transfers">
+        <article class="card"><h3>CMB空港 → ミリッサ</h3><p>バンダラナイケ国際空港からミリッサまでの専用車片道料金です。復路や他の車種は別途お見積もりします。</p></article>
+      </div>
+
+    </section>
     <div class="layout explore">
       <div data-reveal>
         <h2>空港と滞在先の移動</h2><h3>空港でのお迎え</h3><p>到着空港とホテルの住所を入力し、備考欄に便名と到着時刻をご記入ください。</p><h3>空港へのお見送り</h3><p>お迎え先と出発便の時刻をお知らせください。大型の荷物は備考欄にご記入ください。</p>
-        <h2>車種と乗車定員</h2>
-        <div id="catalog" class="card-grid"><p>車種と乗車定員はお問い合わせください。</p></div>
+        <div id="catalog" class="card-grid"></div>
       </div>
       <form class="card" style="display:block" id="service-form">
         <h2>お問い合わせ内容</h2>
@@ -79,6 +94,38 @@
         <p role="status" id="status">現在WhatsAppでのお問い合わせはご利用いただけません。</p>
       </form>
     </div>
+    <section class="layout" id="custom-transfer" aria-labelledby="custom-heading" data-reveal>
+      <div>
+        <small>スリランカの空港送迎</small>
+        <h2 id="custom-heading">ご希望の目的地まで、あなただけの送迎プラン</h2>
+        <p id="custom-description">スリランカ国内のご希望の目的地まで、お客様の旅程に合わせた専用車で快適にお送りします。お見積もりはサクラトラベルへお気軽にご相談ください。</p>
+        <img src="../assets/images/services/airport-transfer.webp" alt="屋根付きの乗り場で待機するタクシー" width="1120" height="747" loading="lazy" decoding="async">
+        <p>空港からホテルへ、ホテルから空港へ、またはホテル間の移動にも専用車をご相談いただけます。コロンボ空港からミリッサへの片道料金は上記をご覧ください。</p>
+      </div>
+      <form id="custom-quote" class="card" aria-labelledby="custom-heading" autocomplete="off">
+        <fieldset disabled>
+          <label><span>送迎の種類</span><select name="transferType" required></select></label>
+          <label><span>乗車場所</span><input type="text" name="pickup" required maxlength="120" pattern=".*\S.*"></label>
+          <label><span>降車場所</span><input type="text" name="dropoff" required maxlength="120" pattern=".*\S.*"></label>
+          <div class="pair">
+            <label><span>ご利用日</span><input type="date" name="travelDate" required></label>
+            <label><span>お迎え時刻</span><input type="time" name="pickupTime" required></label>
+          </div>
+          <label><span>便名（任意）</span><input type="text" name="flight" maxlength="24"></label>
+          <div class="pair">
+            <label><span>大人の人数</span><input type="number" name="adults" min="1" required value="1"></label>
+            <label><span>子どもの人数</span><input type="number" name="childrenCount" min="0" required value="0"></label>
+            <label><span>荷物の個数</span><input type="number" name="luggage" min="0" required value="0"></label>
+            <label><span>ご希望の車種</span><select name="vehicleType" required></select></label>
+          </div>
+          <label><span>その他のご要望</span><textarea name="requirements" rows="3" maxlength="500"></textarea></label>
+          <strong>料金はお問い合わせください</strong>
+          <button class="button button--whatsapp" type="submit">WhatsAppで見積もりを依頼する</button>
+        </fieldset>
+        <p role="status"></p>
+      </form>
+    </section>
+    <nav class="offer-footer" aria-label="関連サービス"><a href="bike-rental.html">バイク・トゥクトゥクレンタル</a><a href="whale-watching.html">ホエールウォッチング</a><a href="safari-packages.html">サファリツアー</a></nav>
   </main>
   <footer>Sakura Travel · スリランカ、ミリッサ<nav data-site-links aria-label="フッター"><a href="about.html">私たちについて</a><a href="faq.html">よくある質問</a><a href="privacy-policy.html">プライバシー</a><a href="terms-and-conditions.html">利用規約</a></nav></footer>
 </body>

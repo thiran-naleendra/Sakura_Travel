@@ -1,0 +1,933 @@
+[
+  {
+    "id": "yala-morning",
+    "slug": "yala-morning",
+    "name": {
+      "en": "Yala Morning Safari from Mirissa",
+      "ja": "ミリッサ発 ヤーラ早朝サファリ"
+    },
+    "description": {
+      "en": "Explore Yala National Park at dawn. Look for leopards, elephants and crocodiles, and listen for birds as the park wakes up.",
+      "ja": "朝のヤーラ国立公園で、鳥のさえずりに耳を傾けながら、ヒョウやゾウ、ワニの姿を探します。"
+    },
+    "category": {
+      "en": "Half-Day Safari",
+      "ja": "半日サファリ"
+    },
+    "location": {
+      "en": "Yala National Park",
+      "ja": "ヤーラ国立公園"
+    },
+    "pickupLocation": {
+      "en": "Mirissa",
+      "ja": "ミリッサ"
+    },
+    "duration": {
+      "en": "Approx. 8–10 hours",
+      "ja": "約8–10時間"
+    },
+    "safariDuration": {
+      "en": "4 hours",
+      "ja": "4時間"
+    },
+    "price": null,
+    "currency": "LKR",
+    "image": "assets/images/tours/safari/yala-morning.webp",
+    "alt": {
+      "en": "Two leopards resting on rocks in Yala",
+      "ja": "岩の上で休むヤーラのヒョウ"
+    },
+    "credit": {
+      "author": "beautyofyala",
+      "url": "https://commons.wikimedia.org/wiki/File:Leopards_Yala.jpg",
+      "license": "Free Art License",
+      "licenseUrl": "https://artlibre.org/licence/lal/en/"
+    },
+    "highlights": {
+      "en": [
+        "Morning jeep safari",
+        "Leopard spotting opportunities",
+        "Asian elephants",
+        "Wildlife photography",
+        "Hotel pickup and drop-off"
+      ],
+      "ja": [
+        "早朝のジープサファリ",
+        "ヒョウ探し",
+        "アジアゾウの観察",
+        "野生動物の撮影",
+        "ホテル送迎"
+      ]
+    },
+    "itinerary": {
+      "en": [
+        "03:30 · Mirissa pickup",
+        "06:00 · Arrive at Yala",
+        "06:00–10:00 · Morning jeep safari",
+        "10:30 · Depart Yala",
+        "13:00 · Return to Mirissa"
+      ],
+      "ja": [
+        "03:30 ミリッサ出発",
+        "06:00 ヤーラ到着",
+        "06:00〜10:00 ジープサファリ",
+        "10:30 ヤーラ出発",
+        "13:00 ミリッサ帰着"
+      ]
+    },
+    "inclusions": {
+      "en": [],
+      "ja": []
+    },
+    "exclusions": {
+      "en": [],
+      "ja": []
+    },
+    "featured": true,
+    "active": true,
+    "seoTitle": {
+      "en": "Yala Morning Safari from Mirissa | Sakura Travel",
+      "ja": "ミリッサ発 ヤーラ早朝サファリ | Sakura Travel"
+    },
+    "seoDescription": {
+      "en": "Explore Yala National Park at dawn. Look for leopards, elephants and crocodiles, and listen for birds as the park wakes up.",
+      "ja": "朝のヤーラ国立公園で、鳥のさえずりに耳を傾けながら、ヒョウやゾウ、ワニの姿を探します。"
+    }
+  },
+  {
+    "id": "yala-afternoon",
+    "slug": "yala-afternoon",
+    "name": {
+      "en": "Yala Afternoon Safari from Mirissa",
+      "ja": "ミリッサ発 ヤーラ午後サファリ"
+    },
+    "description": {
+      "en": "Spend the afternoon exploring Yala’s forests, grasslands and watering holes as the light softens towards sunset.",
+      "ja": "午後のヤーラで森や草原、水場を巡り、夕暮れに移りゆく風景を楽しみます。"
+    },
+    "category": {
+      "en": "Half-Day Safari",
+      "ja": "半日サファリ"
+    },
+    "location": {
+      "en": "Yala National Park",
+      "ja": "ヤーラ国立公園"
+    },
+    "pickupLocation": {
+      "en": "Mirissa",
+      "ja": "ミリッサ"
+    },
+    "duration": {
+      "en": "Approx. 8–10 hours",
+      "ja": "約8–10時間"
+    },
+    "safariDuration": {
+      "en": "4 hours",
+      "ja": "4時間"
+    },
+    "price": null,
+    "currency": "LKR",
+    "image": "assets/images/tours/safari/yala-afternoon.webp",
+    "alt": {
+      "en": "Elephant herd in Yala",
+      "ja": "ヤーラのゾウの群れ"
+    },
+    "credit": {
+      "author": "Adbar",
+      "url": "https://commons.wikimedia.org/wiki/File:Elephant_Herd_Yala_National_Park.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "highlights": {
+      "en": [
+        "Afternoon wildlife viewing",
+        "Sunset photography",
+        "Look for leopards and elephants",
+        "Flexible afternoon departure"
+      ],
+      "ja": [
+        "午後の野生動物観察",
+        "夕景の撮影",
+        "ヒョウやゾウ探し",
+        "出発時間は応相談"
+      ]
+    },
+    "itinerary": {
+      "en": [
+        "11:30 · Hotel pickup",
+        "14:00 · Start jeep safari",
+        "18:00 · Finish safari",
+        "20:30 · Return to Mirissa"
+      ],
+      "ja": [
+        "11:30 ホテル出発",
+        "14:00 ジープサファリ開始",
+        "18:00 サファリ終了",
+        "20:30 ミリッサ帰着"
+      ]
+    },
+    "inclusions": {
+      "en": [],
+      "ja": []
+    },
+    "exclusions": {
+      "en": [],
+      "ja": []
+    },
+    "featured": false,
+    "active": true,
+    "seoTitle": {
+      "en": "Yala Afternoon Safari from Mirissa | Sakura Travel",
+      "ja": "ミリッサ発 ヤーラ午後サファリ | Sakura Travel"
+    },
+    "seoDescription": {
+      "en": "Spend the afternoon exploring Yala’s forests, grasslands and watering holes as the light softens towards sunset.",
+      "ja": "午後のヤーラで森や草原、水場を巡り、夕暮れに移りゆく風景を楽しみます。"
+    },
+    "imageSmall": "assets/images/tours/safari/yala-afternoon-480.webp",
+    "imageWidth": 1080
+  },
+  {
+    "id": "yala-full-day",
+    "slug": "yala-full-day",
+    "name": {
+      "en": "Yala Full-Day Wildlife Safari",
+      "ja": "ヤーラ終日サファリ"
+    },
+    "description": {
+      "en": "Pair morning and afternoon drives across Yala’s varied habitats. Transfers from Mirissa can be arranged separately on request.",
+      "ja": "午前と午後のドライブでヤーラの多彩な自然を満喫。ミリッサからの送迎は別途ご相談ください。"
+    },
+    "category": {
+      "en": "Full-Day Safari",
+      "ja": "終日サファリ"
+    },
+    "location": {
+      "en": "Yala National Park",
+      "ja": "ヤーラ国立公園"
+    },
+    "pickupLocation": {
+      "en": "Preferably accommodation near Yala",
+      "ja": "ヤーラ周辺の宿泊先を推奨"
+    },
+    "duration": null,
+    "safariDuration": {
+      "en": "Approx. 10–12 hours",
+      "ja": "約10–12時間"
+    },
+    "price": null,
+    "currency": "LKR",
+    "image": "assets/images/tours/safari/yala-full-day.webp",
+    "alt": {
+      "en": "Great stone-curlew at the water’s edge in Yala",
+      "ja": "ヤーラの水辺のオオイシチドリ"
+    },
+    "credit": {
+      "author": "Thimindu",
+      "url": "https://commons.wikimedia.org/wiki/File:Thimindu_2009_09_27_Yala_Great_Stone_Curlew_2.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "highlights": {
+      "en": [
+        "Extended jeep safari",
+        "Leopard spotting opportunities",
+        "Wildlife photography",
+        "Breakfast and lunch breaks",
+        "Varied habitats"
+      ],
+      "ja": [
+        "長時間のジープサファリ",
+        "ヒョウ探し",
+        "野生動物の撮影",
+        "朝食と昼食の休憩",
+        "多様な自然環境"
+      ]
+    },
+    "itinerary": {
+      "en": [
+        "05:30 · Pickup near Yala",
+        "06:00 · Morning safari",
+        "09:00 · Breakfast break",
+        "12:00 · Lunch and rest",
+        "14:00 · Afternoon safari",
+        "18:00 · Finish safari",
+        "Evening · Return to accommodation"
+      ],
+      "ja": [
+        "05:30 ヤーラ周辺の宿泊先を出発",
+        "06:00 午前のサファリ",
+        "09:00 朝食休憩",
+        "12:00 昼食・休憩",
+        "14:00 午後のサファリ",
+        "18:00 サファリ終了",
+        "夕方 宿泊先へ"
+      ]
+    },
+    "inclusions": {
+      "en": [],
+      "ja": []
+    },
+    "exclusions": {
+      "en": [],
+      "ja": []
+    },
+    "featured": false,
+    "active": true,
+    "seoTitle": {
+      "en": "Yala Full-Day Wildlife Safari | Sakura Travel",
+      "ja": "ヤーラ終日サファリ | Sakura Travel"
+    },
+    "seoDescription": {
+      "en": "Pair morning and afternoon drives across Yala’s varied habitats. Transfers from Mirissa can be arranged separately on request.",
+      "ja": "午前と午後のドライブでヤーラの多彩な自然を満喫。ミリッサからの送迎は別途ご相談ください。"
+    },
+    "imageSmall": "assets/images/tours/safari/yala-full-day-480.webp",
+    "imageWidth": 1080
+  },
+  {
+    "id": "udawalawe-elephants",
+    "slug": "udawalawe-elephants",
+    "name": {
+      "en": "Udawalawe Elephant Safari from Mirissa",
+      "ja": "ミリッサ発 ウダワラウェのゾウ観察サファリ"
+    },
+    "description": {
+      "en": "Watch for wild Asian elephants in the open grasslands, with chances to see water buffalo, deer, crocodiles and waterbirds.",
+      "ja": "草原で野生のアジアゾウを探します。水牛やシカ、ワニ、水鳥にも出会えるかもしれません。"
+    },
+    "category": {
+      "en": "Half-Day Safari",
+      "ja": "半日サファリ"
+    },
+    "location": {
+      "en": "Udawalawe National Park",
+      "ja": "ウダワラウェ国立公園"
+    },
+    "pickupLocation": {
+      "en": "Mirissa",
+      "ja": "ミリッサ"
+    },
+    "duration": {
+      "en": "Approx. 8–10 hours",
+      "ja": "約8–10時間"
+    },
+    "safariDuration": {
+      "en": "3–4 hours",
+      "ja": "3–4時間"
+    },
+    "price": null,
+    "currency": "LKR",
+    "image": "assets/images/tours/safari/udawalawe-elephants.webp",
+    "alt": {
+      "en": "Elephant on the reservoir shore at Udawalawe",
+      "ja": "ウダワラウェの貯水池とゾウ"
+    },
+    "credit": {
+      "author": "PIERRE ANDRE LECLERCQ",
+      "url": "https://commons.wikimedia.org/wiki/File:Parc_national_de_Uda_Walawa_Sri-Lanka_%284%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "highlights": {
+      "en": [
+        "Wild elephant herds",
+        "Open grasslands",
+        "Reservoir views",
+        "Birdwatching",
+        "Optional Elephant Transit Home visit"
+      ],
+      "ja": [
+        "野生のゾウの群れ",
+        "広大な草原",
+        "貯水池の眺め",
+        "野鳥観察",
+        "希望者はゾウの保護施設へ"
+      ]
+    },
+    "itinerary": {
+      "en": [
+        "04:00 · Mirissa pickup",
+        "06:00 · Start jeep safari",
+        "10:00 · Finish safari",
+        "Optional Elephant Transit Home visit",
+        "Lunch or refreshment break",
+        "Afternoon · Return to Mirissa"
+      ],
+      "ja": [
+        "04:00 ミリッサ出発",
+        "06:00 ジープサファリ開始",
+        "10:00 サファリ終了",
+        "希望者はエレファント・トランジット・ホーム見学",
+        "昼食または軽食休憩",
+        "午後 ミリッサ帰着"
+      ]
+    },
+    "inclusions": {
+      "en": [],
+      "ja": []
+    },
+    "exclusions": {
+      "en": [],
+      "ja": []
+    },
+    "featured": true,
+    "active": true,
+    "seoTitle": {
+      "en": "Udawalawe Elephant Safari from Mirissa | Sakura Travel",
+      "ja": "ミリッサ発 ウダワラウェのゾウ観察サファリ | Sakura Travel"
+    },
+    "seoDescription": {
+      "en": "Watch for wild Asian elephants in the open grasslands, with chances to see water buffalo, deer, crocodiles and waterbirds.",
+      "ja": "草原で野生のアジアゾウを探します。水牛やシカ、ワニ、水鳥にも出会えるかもしれません。"
+    },
+    "imageSmall": "assets/images/tours/safari/udawalawe-elephants-480.webp",
+    "imageWidth": 960
+  },
+  {
+    "id": "bundala-birds",
+    "slug": "bundala-birds",
+    "name": {
+      "en": "Bundala Birdwatching Safari",
+      "ja": "ブンダラ野鳥観察サファリ"
+    },
+    "description": {
+      "en": "Explore Bundala’s lagoons, wetlands and coast with time for birdwatching and nature photography.",
+      "ja": "ブンダラの潟湖や湿地、海岸を巡り、野鳥観察や自然写真の撮影を楽しみます。"
+    },
+    "category": {
+      "en": "Birdwatching Safari",
+      "ja": "野鳥観察"
+    },
+    "location": {
+      "en": "Bundala National Park",
+      "ja": "ブンダラ国立公園"
+    },
+    "pickupLocation": {
+      "en": "Mirissa",
+      "ja": "ミリッサ"
+    },
+    "duration": null,
+    "safariDuration": {
+      "en": "3–4 hours",
+      "ja": "3–4時間"
+    },
+    "price": null,
+    "currency": "LKR",
+    "image": "assets/images/tours/safari/bundala-birds.webp",
+    "alt": {
+      "en": "Green bee-eater perched in Bundala",
+      "ja": "ブンダラの枝にとまるハチクイ"
+    },
+    "credit": {
+      "author": "A.Savin",
+      "url": "https://commons.wikimedia.org/wiki/File:SL_Bundala_NP_asv2020-01_img08.jpg",
+      "license": "Free Art License",
+      "licenseUrl": "https://artlibre.org/licence/lal/en/"
+    },
+    "highlights": {
+      "en": [
+        "Resident and migratory birds",
+        "Coastal wetlands",
+        "Crocodiles",
+        "Nature photography"
+      ],
+      "ja": [
+        "留鳥と渡り鳥",
+        "海岸沿いの湿地",
+        "ワニの観察",
+        "自然写真の撮影"
+      ]
+    },
+    "itinerary": {
+      "en": [
+        "Morning or afternoon · Hotel pickup",
+        "Transfer to Bundala National Park",
+        "3–4 hour jeep safari",
+        "Explore lagoons and wetlands",
+        "Return to hotel"
+      ],
+      "ja": [
+        "午前または午後 ホテル出発",
+        "ブンダラ国立公園へ移動",
+        "3〜4時間のジープサファリ",
+        "潟湖や湿地を観察",
+        "ホテル帰着"
+      ]
+    },
+    "inclusions": {
+      "en": [],
+      "ja": []
+    },
+    "exclusions": {
+      "en": [],
+      "ja": []
+    },
+    "featured": false,
+    "active": true,
+    "seoTitle": {
+      "en": "Bundala Birdwatching Safari | Sakura Travel",
+      "ja": "ブンダラ野鳥観察サファリ | Sakura Travel"
+    },
+    "seoDescription": {
+      "en": "Explore Bundala’s lagoons, wetlands and coast with time for birdwatching and nature photography.",
+      "ja": "ブンダラの潟湖や湿地、海岸を巡り、野鳥観察や自然写真の撮影を楽しみます。"
+    },
+    "imageSmall": "assets/images/tours/safari/bundala-birds-480.webp",
+    "imageWidth": 1080
+  },
+  {
+    "id": "lunugamvehera",
+    "slug": "lunugamvehera",
+    "name": {
+      "en": "Lunugamvehera Wildlife Safari",
+      "ja": "ルヌガンウェヘラ野生動物サファリ"
+    },
+    "description": {
+      "en": "Follow a quieter route through southern Sri Lanka’s forests and reservoirs in search of wildlife.",
+      "ja": "スリランカ南部の静かな森や貯水池を巡り、野生動物を探します。"
+    },
+    "category": {
+      "en": "Half-Day Safari",
+      "ja": "半日サファリ"
+    },
+    "location": {
+      "en": "Lunugamvehera National Park",
+      "ja": "ルヌガンウェヘラ国立公園"
+    },
+    "pickupLocation": {
+      "en": "Hotel by arrangement",
+      "ja": "ホテル（場所は応相談）"
+    },
+    "duration": null,
+    "safariDuration": {
+      "en": "4–5 hours",
+      "ja": "4–5時間"
+    },
+    "price": null,
+    "currency": "LKR",
+    "image": "assets/images/tours/safari/lunugamvehera.webp",
+    "alt": {
+      "en": "Woodland in Lunugamvehera",
+      "ja": "ルヌガンウェヘラの森"
+    },
+    "credit": {
+      "author": "Mammalwatcher",
+      "url": "https://commons.wikimedia.org/wiki/File:Landscape_with_elephant_at_Lunugamvehera_National_Park.JPG",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "highlights": {
+      "en": [
+        "Elephants",
+        "Deer and buffalo",
+        "Birdwatching",
+        "Forest landscapes"
+      ],
+      "ja": [
+        "ゾウの観察",
+        "シカや水牛",
+        "野鳥観察",
+        "森の風景"
+      ]
+    },
+    "itinerary": {
+      "en": [
+        "Hotel pickup",
+        "Transfer to the national park",
+        "4–5 hour jeep safari",
+        "Break at a designated rest area",
+        "Return to hotel"
+      ],
+      "ja": [
+        "ホテル出発",
+        "国立公園へ移動",
+        "4〜5時間のジープサファリ",
+        "指定の休憩場所で一休み",
+        "ホテル帰着"
+      ]
+    },
+    "inclusions": {
+      "en": [],
+      "ja": []
+    },
+    "exclusions": {
+      "en": [],
+      "ja": []
+    },
+    "featured": false,
+    "active": true,
+    "seoTitle": {
+      "en": "Lunugamvehera Wildlife Safari | Sakura Travel",
+      "ja": "ルヌガンウェヘラ野生動物サファリ | Sakura Travel"
+    },
+    "seoDescription": {
+      "en": "Follow a quieter route through southern Sri Lanka’s forests and reservoirs in search of wildlife.",
+      "ja": "スリランカ南部の静かな森や貯水池を巡り、野生動物を探します。"
+    },
+    "imageSmall": "assets/images/tours/safari/lunugamvehera-480.webp",
+    "imageWidth": 1080
+  },
+  {
+    "id": "mirissa-ella-safari",
+    "slug": "mirissa-ella-safari",
+    "name": {
+      "en": "Mirissa to Ella Transfer with Udawalawe Safari",
+      "ja": "ミリッサ発 エッラ行き送迎とウダワラウェサファリ"
+    },
+    "description": {
+      "en": "Break up the journey from the southern coast to the hill country with a jeep safari in Udawalawe.",
+      "ja": "南海岸から高原の町エッラへ。途中、ウダワラウェでジープサファリを楽しみます。"
+    },
+    "category": {
+      "en": "Safari and Transfer",
+      "ja": "サファリと送迎"
+    },
+    "location": {
+      "en": "Mirissa → Udawalawe → Ella",
+      "ja": "ミリッサ → ウダワラウェ → エッラ"
+    },
+    "pickupLocation": {
+      "en": "Mirissa",
+      "ja": "ミリッサ"
+    },
+    "duration": {
+      "en": "Approx. 8–10 hours",
+      "ja": "約8–10時間"
+    },
+    "safariDuration": null,
+    "price": null,
+    "currency": "LKR",
+    "image": "assets/images/tours/safari/mirissa-ella-safari.webp",
+    "alt": {
+      "en": "Elephants in Udawalawe grassland",
+      "ja": "ウダワラウェの草原のゾウ"
+    },
+    "credit": {
+      "author": "Jimfbleak",
+      "url": "https://commons.wikimedia.org/wiki/File:Udawallawe36.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "highlights": {
+      "en": [
+        "Mirissa hotel pickup",
+        "Udawalawe jeep safari",
+        "Scenic hill country drive",
+        "Ella hotel drop-off"
+      ],
+      "ja": [
+        "ミリッサのホテル出発",
+        "ウダワラウェのジープサファリ",
+        "高原の景色",
+        "エッラのホテルまで送迎"
+      ]
+    },
+    "itinerary": {
+      "en": [
+        "05:00 · Mirissa pickup",
+        "07:00 · Start Udawalawe safari",
+        "11:00 · Finish safari",
+        "11:30 · Depart for Ella",
+        "Afternoon · Drop-off at accommodation in Ella"
+      ],
+      "ja": [
+        "05:00 ミリッサ出発",
+        "07:00 ウダワラウェサファリ開始",
+        "11:00 サファリ終了",
+        "11:30 エッラへ出発",
+        "午後 エッラの宿泊先に到着"
+      ]
+    },
+    "inclusions": {
+      "en": [],
+      "ja": []
+    },
+    "exclusions": {
+      "en": [],
+      "ja": []
+    },
+    "featured": true,
+    "active": true,
+    "seoTitle": {
+      "en": "Mirissa to Ella Transfer with Udawalawe Safari | Sakura Travel",
+      "ja": "ミリッサ発 エッラ行き送迎とウダワラウェサファリ | Sakura Travel"
+    },
+    "seoDescription": {
+      "en": "Break up the journey from the southern coast to the hill country with a jeep safari in Udawalawe.",
+      "ja": "南海岸から高原の町エッラへ。途中、ウダワラウェでジープサファリを楽しみます。"
+    }
+  },
+  {
+    "id": "minneriya-elephants",
+    "slug": "minneriya-elephants",
+    "name": {
+      "en": "Minneriya or Kaudulla Elephant Safari",
+      "ja": "ミンネリヤまたはカウドゥッラのゾウ観察サファリ"
+    },
+    "description": {
+      "en": "Look for elephants in the Cultural Triangle. The choice of park depends on seasonal conditions.",
+      "ja": "文化三角地帯で野生のゾウを探します。季節や現地の状況に合わせて公園を選びます。"
+    },
+    "category": {
+      "en": "Half-Day Safari",
+      "ja": "半日サファリ"
+    },
+    "location": {
+      "en": "Cultural Triangle",
+      "ja": "文化三角地帯"
+    },
+    "pickupLocation": {
+      "en": "Habarana, Sigiriya or Dambulla",
+      "ja": "ハバラナ、シーギリヤ、ダンブッラ"
+    },
+    "duration": null,
+    "safariDuration": {
+      "en": "3–4 hours",
+      "ja": "3–4時間"
+    },
+    "price": null,
+    "currency": "LKR",
+    "image": "assets/images/tours/safari/minneriya-elephants.webp",
+    "alt": {
+      "en": "Elephant beside vehicles in Minneriya",
+      "ja": "ミンネリヤの車のそばにいるゾウ"
+    },
+    "credit": {
+      "author": "Al Jazeera English",
+      "url": "https://commons.wikimedia.org/wiki/File:At_Minneriya_National_Park%2C_certain_elephants_are_known_to_be_more_aggressive_as_a_result_of_past_encounters_with_humans_-_Flickr_-_Al_Jazeera_English.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    "highlights": {
+      "en": [
+        "Elephant herds",
+        "Reservoir landscapes",
+        "Birdlife",
+        "Wildlife photography"
+      ],
+      "ja": [
+        "ゾウの群れ",
+        "貯水池の風景",
+        "野鳥観察",
+        "野生動物の撮影"
+      ]
+    },
+    "itinerary": {
+      "en": [
+        "Afternoon · Hotel pickup",
+        "Transfer to Minneriya, Kaudulla or another suitable park",
+        "3–4 hour jeep safari",
+        "Evening · Return to hotel"
+      ],
+      "ja": [
+        "午後 ホテル出発",
+        "ミンネリヤ、カウドゥッラなど季節に合う公園へ",
+        "3〜4時間のジープサファリ",
+        "夕方 ホテル帰着"
+      ]
+    },
+    "inclusions": {
+      "en": [],
+      "ja": []
+    },
+    "exclusions": {
+      "en": [],
+      "ja": []
+    },
+    "featured": false,
+    "active": true,
+    "seoTitle": {
+      "en": "Minneriya or Kaudulla Elephant Safari | Sakura Travel",
+      "ja": "ミンネリヤまたはカウドゥッラのゾウ観察サファリ | Sakura Travel"
+    },
+    "seoDescription": {
+      "en": "Look for elephants in the Cultural Triangle. The choice of park depends on seasonal conditions.",
+      "ja": "文化三角地帯で野生のゾウを探します。季節や現地の状況に合わせて公園を選びます。"
+    },
+    "imageSmall": "assets/images/tours/safari/minneriya-elephants-480.webp",
+    "imageWidth": 1080
+  },
+  {
+    "id": "wilpattu",
+    "slug": "wilpattu",
+    "name": {
+      "en": "Wilpattu Wildlife Safari",
+      "ja": "ウィルパットゥ野生動物サファリ"
+    },
+    "description": {
+      "en": "Explore forests and natural lakes in search of leopards, sloth bears and other wildlife.",
+      "ja": "森と天然の湖を巡り、ヒョウやナマケグマなどの野生動物を探します。"
+    },
+    "category": {
+      "en": "Half-Day or Full-Day Safari",
+      "ja": "半日・終日サファリ"
+    },
+    "location": {
+      "en": "Wilpattu National Park",
+      "ja": "ウィルパットゥ国立公園"
+    },
+    "pickupLocation": {
+      "en": "Accommodation near Wilpattu",
+      "ja": "ウィルパットゥ周辺の宿泊先"
+    },
+    "duration": null,
+    "safariDuration": {
+      "en": "Flexible",
+      "ja": "応相談"
+    },
+    "price": null,
+    "currency": "LKR",
+    "image": "assets/images/tours/safari/wilpattu.webp",
+    "alt": {
+      "en": "Leopard in the grass in Wilpattu",
+      "ja": "ウィルパットゥの草むらのヒョウ"
+    },
+    "credit": {
+      "author": "Gerard Mendis",
+      "url": "https://commons.wikimedia.org/wiki/File:Sri_Lankan_leopard_%28Panthera_pardus_kotiya%29_at_Wilpattu_National_Park.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "highlights": {
+      "en": [
+        "Leopard spotting opportunities",
+        "Natural lakes",
+        "Forest landscapes",
+        "Wildlife photography"
+      ],
+      "ja": [
+        "ヒョウ探し",
+        "天然の湖",
+        "森の風景",
+        "野生動物の撮影"
+      ]
+    },
+    "itinerary": {
+      "en": [
+        "Early morning · Hotel pickup",
+        "Enter Wilpattu National Park",
+        "Morning wildlife drive",
+        "Picnic break on full-day trips",
+        "Optional afternoon safari",
+        "Return to accommodation"
+      ],
+      "ja": [
+        "早朝 ホテル出発",
+        "ウィルパットゥ国立公園に入園",
+        "午前のサファリ",
+        "終日コースはピクニック休憩",
+        "希望者は午後もサファリ",
+        "宿泊先へ"
+      ]
+    },
+    "inclusions": {
+      "en": [],
+      "ja": []
+    },
+    "exclusions": {
+      "en": [],
+      "ja": []
+    },
+    "featured": false,
+    "active": true,
+    "seoTitle": {
+      "en": "Wilpattu Wildlife Safari | Sakura Travel",
+      "ja": "ウィルパットゥ野生動物サファリ | Sakura Travel"
+    },
+    "seoDescription": {
+      "en": "Explore forests and natural lakes in search of leopards, sloth bears and other wildlife.",
+      "ja": "森と天然の湖を巡り、ヒョウやナマケグマなどの野生動物を探します。"
+    },
+    "imageSmall": "assets/images/tours/safari/wilpattu-480.webp",
+    "imageWidth": 1080
+  },
+  {
+    "id": "southern-wildlife",
+    "slug": "southern-wildlife",
+    "name": {
+      "en": "Southern Sri Lanka Wildlife Adventure",
+      "ja": "スリランカ南部 3つの国立公園を巡る旅"
+    },
+    "description": {
+      "en": "Design a three-day wildlife journey across three southern national parks, from elephant country to coastal wetlands.",
+      "ja": "ゾウが暮らす草原から海岸沿いの湿地まで、南部の国立公園を巡る3日間。日程はご希望に合わせて調整できます。"
+    },
+    "category": {
+      "en": "Multi-Day Safari",
+      "ja": "宿泊付きサファリ"
+    },
+    "location": {
+      "en": "Udawalawe · Yala · Bundala",
+      "ja": "ウダワラウェ・ヤーラ・ブンダラ"
+    },
+    "pickupLocation": {
+      "en": "Mirissa",
+      "ja": "ミリッサ"
+    },
+    "duration": {
+      "en": "3 days / 2 nights",
+      "ja": "2泊3日"
+    },
+    "safariDuration": null,
+    "price": null,
+    "currency": "LKR",
+    "image": "assets/images/tours/safari/southern-wildlife.webp",
+    "alt": {
+      "en": "Wild elephant in southern Sri Lanka",
+      "ja": "スリランカ南部の野生のゾウ"
+    },
+    "credit": {
+      "author": "Mammalwatcher",
+      "url": "https://commons.wikimedia.org/wiki/File:Elephant_bull_at_Lunugamvehera_National_Park.JPG",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "highlights": {
+      "en": [
+        "Three national parks",
+        "Look for elephants and leopards",
+        "Birdwatching",
+        "Multi-day wildlife photography"
+      ],
+      "ja": [
+        "3つの国立公園",
+        "ゾウやヒョウ探し",
+        "野鳥観察",
+        "3日間の野生動物撮影"
+      ]
+    },
+    "itinerary": {
+      "en": [
+        "Day 1 · Mirissa pickup, transfer to Udawalawe, elephant safari and overnight near Yala",
+        "Day 2 · Full-day Yala safari with morning and afternoon drives, overnight near Yala",
+        "Day 3 · Bundala birdwatching safari and transfer back to Mirissa"
+      ],
+      "ja": [
+        "1日目 ミリッサ発、ウダワラウェでゾウを観察しヤーラ周辺泊",
+        "2日目 ヤーラで午前・午後の終日サファリ、ヤーラ周辺泊",
+        "3日目 ブンダラで野鳥観察後、ミリッサへ"
+      ]
+    },
+    "inclusions": {
+      "en": [],
+      "ja": []
+    },
+    "exclusions": {
+      "en": [],
+      "ja": []
+    },
+    "featured": false,
+    "active": true,
+    "seoTitle": {
+      "en": "Southern Sri Lanka Wildlife Adventure | Sakura Travel",
+      "ja": "スリランカ南部 3つの国立公園を巡る旅 | Sakura Travel"
+    },
+    "seoDescription": {
+      "en": "Design a three-day wildlife journey across three southern national parks, from elephant country to coastal wetlands.",
+      "ja": "ゾウが暮らす草原から海岸沿いの湿地まで、南部の国立公園を巡る3日間。日程はご希望に合わせて調整できます。"
+    },
+    "imageSmall": "assets/images/tours/safari/southern-wildlife-480.webp",
+    "imageWidth": 1080
+  }
+]

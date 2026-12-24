@@ -7,7 +7,7 @@
       "en": "Tours",
       "ja": "ツアー一覧"
     },
-    "active": false,
+    "active": true,
     "description": {
       "en": "",
       "ja": ""
@@ -24,7 +24,7 @@
       "en": "Custom Tour",
       "ja": "オーダーメイドツアー"
     },
-    "active": false,
+    "active": true,
     "description": {
       "en": "",
       "ja": ""
@@ -41,7 +41,7 @@
       "en": "Airport Transfers",
       "ja": "空港送迎"
     },
-    "active": false,
+    "active": true,
     "description": {
       "en": "",
       "ja": ""
@@ -58,7 +58,7 @@
       "en": "Motorbike and scooter rentals",
       "ja": "バイク・スクーターレンタル"
     },
-    "active": false,
+    "active": true,
     "description": {
       "en": "",
       "ja": ""
@@ -75,7 +75,7 @@
       "en": "Japanese-speaking tour guides",
       "ja": "日本語ガイド"
     },
-    "active": false,
+    "active": true,
     "description": {
       "en": "",
       "ja": ""
@@ -83,5 +83,35 @@
     "price": null,
     "currency": null,
     "durationMinutes": null
+  },
+  {
+    "id": "tuk-tuk-rental",
+    "slug": "tuk-tuk-rental",
+    "path": "bike-rental.html#tuk-tuk",
+    "title": {
+      "en": "Tuk-tuk rental",
+      "ja": "トゥクトゥクレンタル"
+    },
+    "active": true
+  },
+  {
+    "id": "whale-watching",
+    "slug": "whale-watching",
+    "path": "whale-watching.html",
+    "title": {
+      "en": "Whale watching",
+      "ja": "ホエールウォッチング"
+    },
+    "active": true
+  },
+  {
+    "id": "safari-packages",
+    "slug": "safari-packages",
+    "path": "safari-packages.html",
+    "title": {
+      "en": "Wildlife safaris",
+      "ja": "野生動物サファリ"
+    },
+    "active": true
   }
 ]

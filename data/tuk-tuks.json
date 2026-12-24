@@ -1,0 +1,33 @@
+[
+  {
+    "id": "mirissa-tuk",
+    "active": true,
+    "title": {
+      "en": "Mirissa tuk-tuk",
+      "ja": "ミリッサのトゥクトゥク"
+    },
+    "description": {
+      "en": "Explore the south coast in a three-wheeler with a covered passenger bench. Share your dates and pickup location to check the rental arrangements.",
+      "ja": "屋根付きの後部座席を備えた三輪車で南海岸を巡りませんか。ご希望の期間と受取場所をお知らせください。"
+    },
+    "image": "assets/images/services/red-tuk-tuk.webp",
+    "alt": {
+      "en": "Red tuk-tuk with a black canopy",
+      "ja": "黒い幌付きの赤いトゥクトゥク"
+    },
+    "dailyRate": 5000,
+    "currency": "LKR",
+    "conditions": null,
+    "hero": {
+      "image": "assets/images/services/0.webp",
+      "alt": {
+        "en": "Red tuk-tuk parked by the beach",
+        "ja": "海辺に停まる赤いトゥクトゥク"
+      },
+      "credit": {
+        "author": "Antonio Araujo",
+        "url": "https://unsplash.com/photos/a-small-red-car-parked-on-the-side-of-a-beach-IrkgZ4c0jn8"
+      }
+    }
+  }
+]
