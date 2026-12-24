@@ -103,7 +103,9 @@ async function addServices(nav, footer, home) {
   document.addEventListener("click", event => {
     if (!menu.contains(event.target) || event.target.closest("a")) menu.open = false;
   });
-  menu.addEventListener("focusout", event => {
-    if (!menu.contains(event.relatedTarget)) menu.open = false;
+  // Touch browsers can blur the summary before dispatching the link click.
+  // Only dismiss on a confirmed focus move outside the dropdown.
+  document.addEventListener("focusin", event => {
+    if (menu.open && !menu.contains(event.target)) menu.open = false;
   });
 }
