@@ -80,8 +80,12 @@
       "ja": []
     },
     "exclusions": {
-      "en": [],
-      "ja": []
+      "en": [
+        "Accommodation"
+      ],
+      "ja": [
+        "宿泊費"
+      ]
     },
     "featured": true,
     "active": true,
@@ -171,8 +175,12 @@
       "ja": []
     },
     "exclusions": {
-      "en": [],
-      "ja": []
+      "en": [
+        "Accommodation"
+      ],
+      "ja": [
+        "宿泊費"
+      ]
     },
     "featured": false,
     "active": true,
@@ -269,8 +277,12 @@
       "ja": []
     },
     "exclusions": {
-      "en": [],
-      "ja": []
+      "en": [
+        "Accommodation"
+      ],
+      "ja": [
+        "宿泊費"
+      ]
     },
     "featured": false,
     "active": true,
@@ -368,8 +380,12 @@
       "ja": []
     },
     "exclusions": {
-      "en": [],
-      "ja": []
+      "en": [
+        "Accommodation"
+      ],
+      "ja": [
+        "宿泊費"
+      ]
     },
     "featured": true,
     "active": true,
@@ -460,8 +476,12 @@
       "ja": []
     },
     "exclusions": {
-      "en": [],
-      "ja": []
+      "en": [
+        "Accommodation"
+      ],
+      "ja": [
+        "宿泊費"
+      ]
     },
     "featured": false,
     "active": true,
@@ -552,8 +572,12 @@
       "ja": []
     },
     "exclusions": {
-      "en": [],
-      "ja": []
+      "en": [
+        "Accommodation"
+      ],
+      "ja": [
+        "宿泊費"
+      ]
     },
     "featured": false,
     "active": true,
@@ -644,8 +668,12 @@
       "ja": []
     },
     "exclusions": {
-      "en": [],
-      "ja": []
+      "en": [
+        "Accommodation"
+      ],
+      "ja": [
+        "宿泊費"
+      ]
     },
     "featured": true,
     "active": true,
@@ -732,8 +760,12 @@
       "ja": []
     },
     "exclusions": {
-      "en": [],
-      "ja": []
+      "en": [
+        "Accommodation"
+      ],
+      "ja": [
+        "宿泊費"
+      ]
     },
     "featured": false,
     "active": true,
@@ -826,8 +858,12 @@
       "ja": []
     },
     "exclusions": {
-      "en": [],
-      "ja": []
+      "en": [
+        "Accommodation"
+      ],
+      "ja": [
+        "宿泊費"
+      ]
     },
     "featured": false,
     "active": true,
@@ -855,7 +891,7 @@
     },
     "category": {
       "en": "Multi-Day Safari",
-      "ja": "宿泊付きサファリ"
+      "ja": "複数日サファリ"
     },
     "location": {
       "en": "Udawalawe · Yala · Bundala",
@@ -899,13 +935,13 @@
     },
     "itinerary": {
       "en": [
-        "Day 1 · Mirissa pickup, transfer to Udawalawe, elephant safari and overnight near Yala",
-        "Day 2 · Full-day Yala safari with morning and afternoon drives, overnight near Yala",
+        "Day 1 · Mirissa pickup, transfer to Udawalawe, elephant safari. Near Yala: Overnight stay at guest-arranged accommodation.",
+        "Day 2 · Full-day Yala safari with morning and afternoon drives. Near Yala: Overnight stay at guest-arranged accommodation.",
         "Day 3 · Bundala birdwatching safari and transfer back to Mirissa"
       ],
       "ja": [
-        "1日目 ミリッサ発、ウダワラウェでゾウを観察しヤーラ周辺泊",
-        "2日目 ヤーラで午前・午後の終日サファリ、ヤーラ周辺泊",
+        "1日目 ミリッサ発、ウダワラウェでゾウを観察。ヤーラ周辺でお客様ご自身で手配された宿泊施設に宿泊します。",
+        "2日目 ヤーラで午前・午後の終日サファリ。ヤーラ周辺でお客様ご自身で手配された宿泊施設に宿泊します。",
         "3日目 ブンダラで野鳥観察後、ミリッサへ"
       ]
     },
@@ -914,8 +950,12 @@
       "ja": []
     },
     "exclusions": {
-      "en": [],
-      "ja": []
+      "en": [
+        "Accommodation"
+      ],
+      "ja": [
+        "宿泊費"
+      ]
     },
     "featured": false,
     "active": true,

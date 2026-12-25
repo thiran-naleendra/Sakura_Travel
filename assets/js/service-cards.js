@@ -70,6 +70,9 @@ async function renderOffer(item, labels, service) {
   if (item.durationMinutes) card.append(element("p", item.durationMinutes + text(" minutes","分")));
   for (const [key, label] of Object.entries(details)) {
     let value = local(item[key]);
+    if (key === "excluded" && item.excluded?.en.includes("Accommodation")) {
+      value = [text("Accommodation not included.", "宿泊費は含まれません。"), ...value.slice(1)];
+    }
     if (!value?.length && !["included","excluded"].includes(key)) continue;
     if (!value?.length && service !== "whale-watching") continue;
     if (!value?.length) value = text("Please confirm with us.","お問い合わせください。");

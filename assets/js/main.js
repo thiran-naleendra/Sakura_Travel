@@ -5,6 +5,25 @@ import { revealOnScroll, afterPaint } from "./utilities.js";
 const footer = initNavigation();
 revealOnScroll();
 
+const credits = document.createElement("small");
+credits.className = "site-credit";
+const copyright = document.createElement("span");
+const designer = document.createElement("span");
+const phone = document.createElement("a");
+phone.href = "tel:+94705651857";
+phone.textContent = "0705651857";
+designer.append(language === "ja" ? "ウェブサイト制作： " : "Website by ", "WebX Tech Solutions · ", phone);
+credits.append(copyright, designer);
+footer.append(credits);
+
+const year = new Intl.DateTimeFormat("en", { year: "numeric", timeZone: "Asia/Colombo" });
+function updateCopyright() {
+  copyright.textContent = "© " + year.format(new Date()) + " Sakura Travel";
+}
+updateCopyright();
+setInterval(updateCopyright, 60000);
+document.addEventListener("visibilitychange", updateCopyright);
+
 afterPaint(async () => {
   const { initAnalytics, trackInquiry } = await import("./analytics.js");
   document.addEventListener("click", event => {

@@ -14,7 +14,15 @@
     },
     "price": null,
     "currency": null,
-    "durationMinutes": null
+    "durationMinutes": null,
+    "excluded": {
+      "en": [
+        "Accommodation"
+      ],
+      "ja": [
+        "宿泊費"
+      ]
+    }
   },
   {
     "id": "custom-tour",
@@ -31,7 +39,15 @@
     },
     "price": null,
     "currency": null,
-    "durationMinutes": null
+    "durationMinutes": null,
+    "excluded": {
+      "en": [
+        "Accommodation"
+      ],
+      "ja": [
+        "宿泊費"
+      ]
+    }
   },
   {
     "id": "airport-transfers",
@@ -48,7 +64,15 @@
     },
     "price": null,
     "currency": null,
-    "durationMinutes": null
+    "durationMinutes": null,
+    "excluded": {
+      "en": [
+        "Accommodation"
+      ],
+      "ja": [
+        "宿泊費"
+      ]
+    }
   },
   {
     "id": "bike-rental",
@@ -82,7 +106,15 @@
     },
     "price": null,
     "currency": null,
-    "durationMinutes": null
+    "durationMinutes": null,
+    "excluded": {
+      "en": [
+        "Accommodation"
+      ],
+      "ja": [
+        "宿泊費"
+      ]
+    }
   },
   {
     "id": "tuk-tuk-rental",
@@ -102,7 +134,15 @@
       "en": "Whale watching",
       "ja": "ホエールウォッチング"
     },
-    "active": true
+    "active": true,
+    "excluded": {
+      "en": [
+        "Accommodation"
+      ],
+      "ja": [
+        "宿泊費"
+      ]
+    }
   },
   {
     "id": "safari-packages",
@@ -112,6 +152,14 @@
       "en": "Wildlife safaris",
       "ja": "野生動物サファリ"
     },
-    "active": true
+    "active": true,
+    "excluded": {
+      "en": [
+        "Accommodation"
+      ],
+      "ja": [
+        "宿泊費"
+      ]
+    }
   }
 ]

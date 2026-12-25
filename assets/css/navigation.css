@@ -53,3 +53,20 @@ body:not(:has(.hero)) main [id] { scroll-margin-top: 5rem; }
 @media (min-width: 58rem) {
   .layout .map-box, main .columns aside { top: 6rem; }
 }
+body > footer .site-credit {
+  order: 10;
+  grid-column: 1 / -1;
+  flex-basis: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .4rem 1rem;
+  border-top: 1px solid #ffffff45;
+  padding-top: 1rem;
+  font-size: .85rem;
+  font-weight: 400;
+  letter-spacing: normal;
+  text-transform: none;
+}
+body > footer .site-credit a { color: #ffd9e0; white-space: nowrap; }

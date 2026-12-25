@@ -11,7 +11,14 @@ export async function inquiryLink(serviceId, detail = "", lang = "en", customMes
     ? [`こんにちは。サクラトラベルの「${title}」についてお伺いします。`, detail,
        "料金と空き状況を教えていただけますか。よろしくお願いいたします。"].filter(Boolean).join("\n\n")
     : "Please send details about " + [title, detail].filter(Boolean).join(" — ") + ".";
-  return `https://wa.me/${phone}?text=${encodeURIComponent(customMessage || message)}`;
+  // Generic site-wide chat uses custom-tour too. Only add the policy to package inquiries.
+  const packageInquiry = service.excluded?.en.includes("Accommodation") &&
+    (serviceId !== "custom-tour" || detail || location.pathname.endsWith("/custom-tour.html"));
+  const stay = lang === "ja"
+    ? "宿泊先は自分で選び、予約・支払いをします。宿泊先に合わせて移動や送迎の調整をお願いします。"
+    : "I’ll choose, book and pay for my own accommodation. Please coordinate transportation, pickup and drop-off with my chosen accommodation.";
+  const body = [customMessage || message, packageInquiry && stay].filter(Boolean).join("\n\n");
+  return `https://wa.me/${phone}?text=${encodeURIComponent(body)}`;
 }
 
 export async function inquiryButton(serviceId, detail = "", lang = "en") {

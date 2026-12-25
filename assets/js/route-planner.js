@@ -20,6 +20,9 @@ async function init() {
       focus.textContent = (route ? t("Day " + (i+1), (i+1) + "日目") + " · " : "") + nameOf(place);
       focus.onclick = () => map.focus(place);
       item.append(focus, document.createElement("br"), describe(place));
+      if (route && i < items.length - 1) {
+        item.append(document.createElement("br"), t("Overnight stay at guest-arranged accommodation.", "お客様ご自身で手配された宿泊施設に宿泊します。"));
+      }
       return item;
     }));
     map.show(items, Boolean(route), route);

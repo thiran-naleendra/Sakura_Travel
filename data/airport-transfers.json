@@ -37,7 +37,15 @@
       "CMB",
       "Bandaranaike International Airport",
       "バンダラナイケ国際空港"
-    ]
+    ],
+    "excluded": {
+      "en": [
+        "Accommodation"
+      ],
+      "ja": [
+        "宿泊費"
+      ]
+    }
   },
   {
     "id": "airport-drop-off",
@@ -54,7 +62,15 @@
     },
     "price": null,
     "currency": null,
-    "durationMinutes": null
+    "durationMinutes": null,
+    "excluded": {
+      "en": [
+        "Accommodation"
+      ],
+      "ja": [
+        "宿泊費"
+      ]
+    }
   },
   {
     "id": "custom-transfer",
@@ -103,6 +119,14 @@
         "en": "Other",
         "ja": "その他"
       }
-    ]
+    ],
+    "excluded": {
+      "en": [
+        "Accommodation"
+      ],
+      "ja": [
+        "宿泊費"
+      ]
+    }
   }
 ]

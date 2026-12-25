@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "id": "accommodation",
+    "active": true,
+    "question": {
+      "en": "Is accommodation included in my package?",
+      "ja": "プランに宿泊費は含まれますか？"
+    },
+    "answer": {
+      "en": "Accommodation is not included in any Sakura Travel package. Guests must choose, book and pay for their own accommodation according to their preferences and budget. Sakura Travel will coordinate transportation, pickup and drop-off around the accommodation you choose.",
+      "ja": "サクラトラベルのどのプランにも宿泊費は含まれません。ご希望やご予算に合わせて、お客様ご自身で宿泊施設を選び、ご予約・お支払いをお願いいたします。ご指定の宿泊先に合わせて、サクラトラベルが移動や送迎を調整します。"
+    }
+  }
+]

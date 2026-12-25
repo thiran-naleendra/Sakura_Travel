@@ -51,6 +51,7 @@ async function cardFor(item) {
     ? item.currency + " " + item.price.toLocaleString("en-US")
     : t("Contact for Price", "料金はお問い合わせください");
   add(card, "strong", price, "offer-price");
+  add(card, "small", t("Accommodation not included.", "宿泊費は含まれません。"));
   const details = add(card, "details");
   const summary = add(details, "summary", t("View Details", "詳細を見る"));
   summary.setAttribute("aria-label", summary.textContent + " · " + name);

@@ -49,7 +49,14 @@
     "itinerary": null,
     "departureTime": null,
     "included": null,
-    "excluded": null,
+    "excluded": {
+      "en": [
+        "Accommodation"
+      ],
+      "ja": [
+        "宿泊費"
+      ]
+    },
     "price": null,
     "currency": "LKR"
   }

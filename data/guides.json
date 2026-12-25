@@ -14,6 +14,14 @@
     },
     "price": null,
     "currency": null,
-    "durationMinutes": null
+    "durationMinutes": null,
+    "excluded": {
+      "en": [
+        "Accommodation"
+      ],
+      "ja": [
+        "宿泊費"
+      ]
+    }
   }
 ]
