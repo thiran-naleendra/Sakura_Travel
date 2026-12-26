@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sakura.example/sitemap.xml
+Sitemap: https://sakuratravelmirissa.com/sitemap.xml

@@ -3,13 +3,13 @@
     "@context": "https://schema.org",
     "@type": "TravelAgency",
     "name": "Sakura Travel",
-    "url": "https://sakura.example/",
+    "url": "https://sakuratravelmirissa.com/",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Mirissa",
       "addressCountry": "LK"
     },
-    "@id": "https://sakura.example/#agency",
+    "@id": "https://sakuratravelmirissa.com/#agency",
     "areaServed": "Sri Lanka"
   },
   "searchConsole": "REPLACE_WITH_SEARCH_CONSOLE_TOKEN",
