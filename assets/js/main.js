@@ -34,7 +34,13 @@ afterPaint(async () => {
 });
 
 afterPaint(async () => {
-  const { inquiryButton } = await import("./whatsapp.js");
-  const button = await inquiryButton(document.body.dataset.service || "custom-tour", "", language);
-  if (button) footer.append(button);
+  const { inquiryLink } = await import("./whatsapp.js");
+  const service = document.body.dataset.service || "custom-tour";
+  const url = await inquiryLink(service, "", language);
+  if (!url) return;
+  const link = footer.querySelector(".number");
+  link.href = url;
+  link.dataset.service = service;
+  const number = new URL(url).pathname.slice(1).replace(/^(94)(\d{2})(\d{3})(\d{4})$/, "+$1 $2 $3 $4");
+  link.textContent = "WhatsApp · " + number;
 });

@@ -73,3 +73,18 @@ body > footer .site-credit {
   text-transform: none;
 }
 body > footer .site-credit a { color: #ffd9e0; white-space: nowrap; }
+
+body > footer { display: grid; align-items: start; gap: 2rem; }
+body > footer nav:not(.legal) { flex-direction: column; align-items: start; gap: 0; }
+footer strong { font-size: 1.1rem; }
+footer .brand-mark { background: white; border-radius: 50%; mix-blend-mode: normal; }
+footer .service-links { border: none; padding: 0; }
+footer .service-links::before { content: attr(aria-label); font-size: 1.1rem; font-weight: bold; }
+footer .legal { grid-column: 1/-1; border-top: 1px solid #ffffff50; padding-top: 1rem; order: 5; }
+footer .number { color: #ffd9e0; }
+@media (min-width: 44rem) {
+  body > footer { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 64rem) {
+  body > footer { grid-template-columns: 1.35fr 1fr 1fr 1fr; }
+}

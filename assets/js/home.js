@@ -24,12 +24,10 @@ dialog.addEventListener("click", event => {
 afterPaint(() => {
   inquiryLink("custom-tour", "", language).then(url => {
     if (!url) return;
-    for (const link of document.querySelectorAll(".inquiry")) {
+    for (const link of document.querySelectorAll("main .inquiry")) {
       link.href = url;
       link.dataset.service = "custom-tour";
     }
-    const number = new URL(url).pathname.slice(1).replace(/^(94)(\d{2})(\d{3})(\d{4})$/, "+$1 $2 $3 $4");
-    document.querySelector(".number").textContent = "WhatsApp · " + number;
   }).catch(console.warn);
 
   loadData("tours").then(tours => {
@@ -67,9 +65,36 @@ const scenes = [
 ];
 let current = 0;
 const photo = document.querySelector("#scene");
+// Match the browser's chosen crop, including the landscape WebP fallback on mobile.
+if ("IntersectionObserver" in window && CSS.supports("mask-image", "url(x)")) {
+  const motion = matchMedia("(prefers-reduced-motion: no-preference)");
+  const water = document.createElement("div");
+  water.className = "sea-motion";
+  water.setAttribute("aria-hidden", "true");
+  const layer = new Image();
+  layer.alt = "";
+  water.append(layer);
+  photo.parentElement.after(water);
+  function syncWater() {
+    const src = photo.currentSrc;
+    water.hidden = !motion.matches || current !== 0 || !photo.naturalWidth ||
+      !/\/home-3(?:-portrait|-sm|-\d+)?\.(avif|webp)$/.test(src);
+    if (water.hidden) return;
+    water.classList.toggle("portrait", src.endsWith("-portrait.avif"));
+    if (layer.src !== src) layer.src = src;
+  }
+  photo.addEventListener("load", syncWater);
+  motion.addEventListener("change", syncWater);
+  syncWater();
+  new IntersectionObserver(([entry]) => {
+    water.classList.toggle("playing", entry.isIntersecting);
+  }).observe(photo);
+}
 document.querySelectorAll(".slider button").forEach((button, index) => {
   button.addEventListener("click", () => {
     current = (current + (index ? 1 : -1) + scenes.length) % scenes.length;
+    const water = document.querySelector(".sea-motion");
+    if (water) water.hidden = true;
     const scene = scenes[current];
     const url = new URL("../images/hero/home-" + scene[0], import.meta.url);
     photo.parentElement.firstElementChild.srcset = url + "-portrait.avif";
