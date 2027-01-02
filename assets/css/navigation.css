@@ -88,3 +88,9 @@ footer .number { color: #ffd9e0; }
 @media (min-width: 64rem) {
   body > footer { grid-template-columns: 1.35fr 1fr 1fr 1fr; }
 }
+body > footer .footer-social { display: flex; flex-wrap: wrap; gap: 1.2rem; }
+.footer-social a::after { content: "↗"; margin-left: .35rem; color: var(--sakura); }
+.footer-social a:hover { text-decoration: underline; }
+.japanese-support { margin-top: 1rem; line-height: 1.7; }
+.japanese-support a { display: flex; color: #ffd9e0; font-weight: 600; }
+main .japanese-support a { color: var(--ocean); text-decoration: underline; }

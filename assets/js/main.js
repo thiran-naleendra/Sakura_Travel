@@ -1,9 +1,44 @@
 import { language } from "./language.js";
+import { loadData } from "./data-loader.js";
 import { initNavigation } from "./navigation.js";
 import { revealOnScroll, afterPaint } from "./utilities.js";
 
 const footer = initNavigation();
 revealOnScroll();
+
+afterPaint(async () => {
+  const { socialLinks, whatsappJapanese } = await loadData("settings");
+  if (/^81\d{10}$/.test(whatsappJapanese)) {
+    const support = document.createElement("div");
+    support.className = "japanese-support";
+    support.lang = "ja";
+    const link = document.createElement("a");
+    link.href = "https://wa.me/" + whatsappJapanese + "?text=" +
+      encodeURIComponent("こんにちは。スリランカ旅行について日本語で相談したいです。");
+    link.dataset.service = "japanese-support";
+    link.textContent = "WhatsApp: " + whatsappJapanese.replace(/^(81)(\d{2})(\d{4})(\d{4})$/, "+$1 $2-$3-$4");
+    support.append("日本語でのお問い合わせ・ご予約", link);
+    footer.querySelector(".number").after(support);
+    const direct = document.querySelector("#japanese-contact");
+    if (direct) direct.replaceWith(link.cloneNode(true));
+  }
+  if (!socialLinks) return;
+  const social = document.createElement("div");
+  social.className = "footer-social";
+  social.setAttribute("role", "group");
+  social.setAttribute("aria-label", language === "ja" ? "公式SNS" : "Social media");
+  for (const [name, url] of Object.entries(socialLinks)) {
+    if (!url.startsWith("https://")) continue;
+    const link = document.createElement("a");
+    link.href = url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.textContent = name;
+    link.setAttribute("aria-label", name + (language === "ja" ? "（新しいタブで開く）" : " (opens in a new tab)"));
+    social.append(link);
+  }
+  footer.querySelector(".number").after(social);
+});
 
 const credits = document.createElement("small");
 credits.className = "site-credit";

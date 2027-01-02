@@ -2,6 +2,11 @@
   "name": "Sakura Travel",
   "location": "Mirissa, Sri Lanka",
   "whatsapp": "94775754704",
+  "whatsappJapanese": "818075603402",
+  "socialLinks": {
+    "TikTok": "https://www.tiktok.com/@sanduwgmlif?_r=1&_t=ZS-9CgIS3jBdky",
+    "Facebook": "https://www.facebook.com/share/18oSKcRuF4/?mibextid=wwXIfr"
+  },
   "googleMapsUrl": null,
   "domain": "https://sakuratravelmirissa.com/",
   "ga4": "G-XXXXXXXXXX",
